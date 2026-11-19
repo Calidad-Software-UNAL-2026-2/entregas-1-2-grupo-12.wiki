@@ -79,7 +79,7 @@ La EDT está orientada a entregables y sigue el modelo de ciclo de vida incremen
 | :-- | :-- | :-- | :-- |
 | 1.1 | Gestión del proyecto | Contrato, PMP, riesgos, calidad, configuración y seguimiento. Se ejecuta durante todo el proyecto. | 6.1.2, 6.3.1, 6.3.2, 6.3.4, 6.3.5, 6.2.5 |
 | 1.2 | Requisitos y arquitectura base | Línea base de requisitos, arquitectura, entornos y componentes transversales del MOD-00 (seguridad, accesibilidad y bitácora) que todos los incrementos reutilizan. | 6.4.2, 6.4.3, 6.4.4, 6.2.2 |
-| 1.3 | Incremento 1 — Publicación y búsqueda | MOD-01, MOD-03, MOD-04 y MOD-05 (18 RF). Los refugios verificados publican mascotas y cualquier visitante puede buscarlas. | 6.4.5 a 6.4.11 |
+| 1.3 | Incremento 1 — Publicación y búsqueda | MOD-01, MOD-03, MOD-04 y MOD-05 (18 RF). Los refugios verificados publican mascotas y cualquier visitante puede buscarlas. | 6.4.2 a 6.4.11 |
 | 1.4 | Incremento 2 — Proceso de adopción | MOD-02, MOD-06, MOD-07 y MOD-08 (15 RF). El adoptante define preferencias, recibe notificaciones, se comunica con el refugio y solicita la adopción. | 6.4.2 a 6.4.11 |
 | 1.5 | Incremento 3 — Comunidad y administración | MOD-09 y MOD-10 (7 RF). Reseñas de adoptantes con interacción verificable, moderación, indicadores y catálogos. | 6.4.2 a 6.4.11 |
 | 1.6 | Cierre y lanzamiento | Pruebas finales del sistema completo, despliegue final, documentación y acta final. | 6.4.9, 6.4.10, 6.4.11, 6.1.2 |
