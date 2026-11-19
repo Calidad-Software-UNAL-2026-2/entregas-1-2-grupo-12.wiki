@@ -81,11 +81,97 @@ Use este bloque una vez por cada proceso seleccionado, sin importar su tipo:
 
 ### 3.1 Procesos estratégicos
 
-_(pegue aquí un bloque del molde por cada proceso estratégico seleccionado)_
+### Proceso: 6.1.2 Suministro
+
+- **Tipo:** Estratégico
+- **Justificación de la selección:** El equipo es el proveedor de PetAdopt. Este proceso formaliza el acuerdo con el cliente y fija lo que se entrega, en qué plazo y con qué criterios de aceptación.
+- **Entradas:** Enunciado del proyecto (modelo verbal), extensión del Paso 1, solicitud del cliente.
+- **Actividades:** Analizar la solicitud del cliente; preparar la propuesta de alcance, plazo y costo; negociar y firmar el contrato; entregar cada incremento y obtener su aceptación; cerrar el acuerdo al final del proyecto.
+- **Salidas:** Contrato firmado ([[08b-Contrato]]), actas de aceptación de cada incremento, acta de cierre.
+- **Recursos:** Equipo del proyecto, representante del cliente, estimación y presupuesto del Paso 6.
+
+### Proceso: 6.2.1 Gestión del modelo de ciclo de vida
+
+- **Tipo:** Estratégico
+- **Justificación de la selección:** El proyecto necesita un modelo de ciclo de vida explícito. El modelo incremental determina cómo se agrupan los módulos en entregas y en qué orden se ejecutan los procesos clave.
+- **Entradas:** Mapa de procesos (esta página), módulos MOD-01 a MOD-10, restricción de seis meses, objetivos de calidad del enunciado.
+- **Actividades:** Seleccionar el modelo de ciclo de vida; definir los incrementos y los módulos que contiene cada uno; establecer los criterios para pasar de un incremento al siguiente; revisar el modelo al cierre de cada incremento y ajustarlo si es necesario.
+- **Salidas:** Modelo de ciclo de vida documentado ([[04c-Modelo-Ciclo-Vida]]), plan de incrementos, criterios de paso entre incrementos.
+- **Recursos:** ISO/IEC/IEEE 12207:2017, material de clase sobre ciclos de vida, líder del proyecto.
+
+### Proceso: 6.2.5 Gestión de la calidad
+
+- **Tipo:** Estratégico
+- **Justificación de la selección:** El enunciado impone objetivos de calidad medibles y exigentes. Este proceso los convierte en una política del proyecto y define cómo se actúa cuando no se cumplen.
+- **Entradas:** RNF-01 a RNF-17, necesidad del negocio N-5, ISO/IEC 25010:2011, resultados de 6.3.7 Medición y 6.3.8 Aseguramiento de la calidad.
+- **Actividades:** Definir la política y los objetivos de calidad del proyecto; asignar a cada objetivo una característica de ISO/IEC 25010 y una métrica; revisar al cierre de cada incremento si los objetivos se cumplen; ordenar acciones correctivas cuando no se cumplen.
+- **Salidas:** Plan de gestión de la calidad (política y objetivos), informes de evaluación de la calidad por incremento, solicitudes de acción correctiva.
+- **Recursos:** ISO/IEC 25010, 25022 y 25023; responsable de calidad del equipo.
+
+### Proceso: 6.3.1 Planificación del proyecto
+
+- **Tipo:** Estratégico
+- **Justificación de la selección:** Sin un plan no hay forma de coordinar al equipo durante seis meses ni de demostrarle al cliente cómo se cumplirá el plazo. Este proceso produce el PMP, que consolida la Entrega 1.
+- **Entradas:** Contrato y alcance, requisitos del Paso 2, modelo de ciclo de vida, registro de riesgos.
+- **Actividades:** Definir el alcance y el EDT; estimar el esfuerzo (FPA y Planning Poker); construir el cronograma con PERT y ruta crítica; asignar responsables y recursos; elaborar el presupuesto y la curva S; consolidar el PMP.
+- **Salidas:** Declaración de alcance y EDT ([[04b-Declaracion-Alcance]]), estimación y cronograma ([[06a-Intro-Estimacion]], Milestones y vista Roadmap), presupuesto ([[06b-Presupuesto-Curva-S]]), PMP ([[08a-PMP]]).
+- **Recursos:** ISO/IEC/IEEE 16326:2009, GitHub Projects (Roadmap), hojas de cálculo, equipo del proyecto.
 
 ### 3.2 Procesos de apoyo
 
-_(pegue aquí un bloque del molde por cada proceso de apoyo seleccionado)_
+### Proceso: 6.2.2 Gestión de la infraestructura
+
+- **Tipo:** De apoyo
+- **Justificación de la selección:** Todos los procesos clave dependen de que existan los entornos de trabajo, el repositorio y los servicios externos de los que depende PetAdopt.
+- **Entradas:** Requisitos de interfaz INT-01 a INT-04, RNF-04 (disponibilidad), RNF-15 (copias de seguridad), necesidades de herramientas del equipo.
+- **Actividades:** Configurar el repositorio, la wiki, los Issues y Actions en GitHub; preparar los entornos de desarrollo, pruebas y producción para Django y la base de datos SQL; contratar y configurar los servicios de correo, geocodificación, almacenamiento de imágenes y monitoreo; mantener la infraestructura operativa durante el proyecto.
+- **Salidas:** Entornos operativos (desarrollo, pruebas y producción), servicios externos configurados, inventario de la infraestructura.
+- **Recursos:** GitHub, proveedor de alojamiento en la nube, proveedores de los servicios INT-01 a INT-04, responsable de infraestructura.
+
+### Proceso: 6.3.2 Evaluación y control del proyecto
+
+- **Tipo:** De apoyo
+- **Justificación de la selección:** En un modelo incremental, cada cierre de incremento es un punto de control. Allí se decide si el proyecto sigue según el plan o si hay que corregir.
+- **Entradas:** PMP y cronograma, avance real en los Issues y Milestones, resultados de 6.3.7 Medición, registro de riesgos.
+- **Actividades:** Comparar el avance real con el planificado en alcance, tiempo y costo; revisar el estado de los riesgos; decidir si se pasa al siguiente incremento; definir y hacer seguimiento a las acciones correctivas; registrar las decisiones en los Issues.
+- **Salidas:** Informe de evaluación del proyecto por incremento, actas de revisión, autorización para pasar al siguiente incremento, solicitudes de cambio.
+- **Recursos:** GitHub Projects (vistas Roadmap y de requisitos), Milestones, reuniones del equipo, líder del proyecto.
+
+### Proceso: 6.3.4 Gestión de riesgos
+
+- **Tipo:** De apoyo
+- **Justificación de la selección:** El dominio tiene riesgos propios: fraude en las adopciones, exposición de datos personales, baja adopción de la plataforma por parte de los refugios y carga superior a la prevista. Si no se gestionan, pueden impedir el cumplimiento de los RNF o de la meta de 500 adopciones.
+- **Entradas:** Requisitos y supuestos de los Pasos 1 y 2, PMP, ambigüedades A1 a A10.
+- **Actividades:** Planificar la gestión de riesgos; identificar los riesgos y clasificarlos; analizarlos según su probabilidad e impacto; definir el tratamiento de cada uno (evitar, mitigar, transferir o aceptar); monitorearlos en cada incremento.
+- **Salidas:** Plan de gestión de riesgos ([[05a-Intro-Gestion-Riesgos]]), registro de riesgos (issues RSG y vista Registro de Riesgos), solicitudes de acción sobre riesgos.
+- **Recursos:** Formulario de issue Riesgo, matriz de probabilidad e impacto, material de clase sobre gestión de riesgos.
+
+### Proceso: 6.3.5 Gestión de la configuración
+
+- **Tipo:** De apoyo
+- **Justificación de la selección:** Los requisitos, la documentación y el código cambian en cada incremento. Sin líneas base controladas no se puede saber qué versión aprobó el cliente ni reconstruir una entrega.
+- **Entradas:** Elementos de configuración (requisitos en Issues, páginas de la wiki, código fuente, configuración de los entornos), solicitudes de cambio.
+- **Actividades:** Identificar los elementos de configuración; definir la estrategia de ramas y etiquetas en Git; establecer una línea base al cierre de cada incremento; evaluar y controlar los cambios; informar el estado de la configuración.
+- **Salidas:** Plan de gestión de la configuración, líneas base etiquetadas por incremento, registro de cambios, notas de versión.
+- **Recursos:** Git y GitHub (ramas, etiquetas, historial de la wiki y de los Issues), material de clase sobre gestión de la configuración.
+
+### Proceso: 6.3.7 Medición
+
+- **Tipo:** De apoyo
+- **Justificación de la selección:** Los 17 RNF definen métricas con umbrales de aceptación. Hace falta un proceso que obtenga esos datos de forma sistemática para que los procesos de calidad y de control tomen decisiones basadas en evidencia.
+- **Entradas:** Métricas y umbrales de RNF-01 a RNF-17, necesidades de información de 6.2.5 y 6.3.2.
+- **Actividades:** Definir qué se mide, cómo y con qué frecuencia; recolectar los datos (tiempos de respuesta, disponibilidad, cobertura de pruebas, complejidad, SUS); analizarlos frente a los umbrales; reportar los resultados.
+- **Salidas:** Procedimientos de medición, registros de medición, informe de medición por incremento.
+- **Recursos:** Herramientas de prueba de carga, servicio de monitoreo (INT-04), herramientas de cobertura y análisis estático, cuestionario SUS.
+
+### Proceso: 6.3.8 Aseguramiento de la calidad
+
+- **Tipo:** De apoyo
+- **Justificación de la selección:** Da evidencia objetiva de que los procesos y productos de cada incremento cumplen lo planificado. Así los problemas se detectan antes de llegar al cliente.
+- **Entradas:** Plan de gestión de la calidad, criterios de aceptación de los RF, productos de cada incremento (código, documentación, resultados de pruebas).
+- **Actividades:** Planificar las evaluaciones de aseguramiento; revisar el código y la documentación; auditar el cumplimiento de WCAG 2.1 y de las prácticas de seguridad; registrar las no conformidades y hacer seguimiento a su cierre.
+- **Salidas:** Informes de evaluación de aseguramiento de la calidad, registro de no conformidades e incidentes.
+- **Recursos:** Listas de verificación, revisiones por pares en pull requests, herramientas de auditoría de accesibilidad y seguridad.
 
 ### 3.3 Procesos clave / misionales
 
