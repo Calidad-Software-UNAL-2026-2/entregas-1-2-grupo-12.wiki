@@ -260,6 +260,56 @@ Use este bloque una vez por cada proceso seleccionado, sin importar su tipo:
 
 ## 4. Diagrama del mapa de procesos
 
-Elabore un diagrama (herramienta libre) que muestre los tres tipos de procesos y su relación entre sí, y arrástrelo directamente a este editor — GitHub lo sube y genera el enlace automáticamente.
+El diagrama sigue la estructura de bandas vista en clase: los procesos estratégicos arriba, los clave en el centro y los de apoyo abajo. Las flechas indican qué información entrega cada proceso a los demás.
 
-<!-- Arrastra aquí la imagen del mapa de procesos -->
+```mermaid
+flowchart TB
+    CLI(["Cliente: necesidades de adopción<br/>y requisitos de calidad"])
+    PROD(["Plataforma PetAdopt operativa<br/>y aceptada por el cliente"])
+
+    subgraph EST["PROCESOS ESTRATÉGICOS"]
+        direction LR
+        E1["6.1.2 Suministro"]
+        E2["6.2.1 Gestión del modelo<br/>de ciclo de vida"]
+        E3["6.3.1 Planificación<br/>del proyecto"]
+        E4["6.2.5 Gestión<br/>de la calidad"]
+    end
+
+    subgraph CLA["PROCESOS CLAVE · se repiten en cada incremento"]
+        direction LR
+        K1["6.4.2 Necesidades y<br/>requisitos interesados"] --> K2["6.4.3 Requisitos<br/>del sistema/software"] --> K3["6.4.4 Arquitectura"] --> K4["6.4.5 Diseño"] --> K5["6.4.7 Implementación"]
+        K5 --> K6["6.4.8 Integración"] --> K7["6.4.9 Verificación"] --> K8["6.4.10 Transición"] --> K9["6.4.11 Validación"]
+        K9 -. "siguiente incremento" .-> K1
+    end
+
+    subgraph APO["PROCESOS DE APOYO"]
+        direction LR
+        A1["6.2.2 Gestión de la<br/>infraestructura"]
+        A2["6.3.2 Evaluación y<br/>control del proyecto"]
+        A3["6.3.4 Gestión<br/>de riesgos"]
+        A4["6.3.5 Gestión de la<br/>configuración"]
+        A5["6.3.7 Medición"]
+        A6["6.3.8 Aseguramiento<br/>de la calidad"]
+    end
+
+    CLI --> E1
+    E1 -- "contrato y alcance" --> K1
+    E2 -- "plan de incrementos" --> CLA
+    E3 -- "PMP y cronograma" --> CLA
+    E4 -- "objetivos de calidad" --> K7
+    K9 --> PROD
+
+    A1 -- "entornos y servicios" --> CLA
+    A4 -- "líneas base" --> CLA
+    A6 -- "evaluaciones" --> CLA
+    A5 -- "mediciones" --> E4
+    A2 -- "desviaciones" --> E3
+    A3 -- "riesgos priorizados" --> E3
+```
+
+**Lectura del diagrama:**
+
+- **Procesos estratégicos:** dan la dirección. El contrato (6.1.2) abre el ciclo con el alcance acordado; el modelo de ciclo de vida, el plan del proyecto y los objetivos de calidad gobiernan la ejecución de los procesos clave.
+- **Procesos clave:** se ejecutan en secuencia dentro de cada incremento. La flecha punteada de 6.4.11 Validación a 6.4.2 representa el modelo incremental: cada incremento vuelve a empezar con la retroalimentación del anterior.
+- **Procesos de apoyo:** proveen a los procesos clave los entornos, las líneas base y las evaluaciones de calidad, y devuelven información a los estratégicos: mediciones a la gestión de la calidad, y desviaciones y riesgos a la planificación.
+- El mapa empieza con las necesidades del cliente y termina con la plataforma operativa aceptada por él.
