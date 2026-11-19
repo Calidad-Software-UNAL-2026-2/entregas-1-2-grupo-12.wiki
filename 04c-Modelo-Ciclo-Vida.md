@@ -29,7 +29,7 @@ El MOD-00 Transversal (seguridad, accesibilidad y bitácora) se construye en la 
 
 ## 3. Orden y relación entre los procesos seleccionados
 
-El modelo organiza en el tiempo los 19 procesos del mapa del Paso 3. Los procesos se relacionan de tres formas distintas.
+El modelo organiza en el tiempo los 19 procesos del mapa del Paso 3. Los procesos se relacionan de cuatro formas distintas.
 
 ### 3.1 Procesos estratégicos y de apoyo: acompañan todo el ciclo
 
