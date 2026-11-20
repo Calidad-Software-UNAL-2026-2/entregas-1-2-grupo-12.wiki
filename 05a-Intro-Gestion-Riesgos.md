@@ -227,6 +227,82 @@ Este tailoring permitirá que el registro de riesgos de PetAdopt sea consistente
 **Referencia normativa:** CMMI Product Team. (2010). *CMMI for Development, Version 1.3 (CMMI-DEV, V1.3)*. Software Engineering Institute, Carnegie Mellon University. Área Risk Management (RSKM), objetivos SG 1, SG 2, SG 3 y prácticas genéricas de GG 2.
 
 
+## 5. Narrativa integrada de implementación de la gestión de riesgos
+
+La gestión de riesgos de PetAdopt se desarrollará mediante un procedimiento sistemático que integra las actividades del proceso 6.3.4 de ISO/IEC/IEEE 12207:2017 con los objetivos y prácticas del área Risk Management (RSKM) de CMMI-DEV v1.3. Este procedimiento estará alineado con el modelo de ciclo de vida incremental seleccionado para el proyecto y permitirá establecer una línea base de riesgos durante la planificación inicial, así como definir los mecanismos para su tratamiento y seguimiento durante los incrementos de desarrollo.
+
+### 5.1. Preparación y planificación
+
+Inicialmente, el equipo establecerá la estrategia de gestión de riesgos, definiendo su alcance, las categorías de riesgo, los criterios de evaluación, los umbrales de aceptación y las responsabilidades correspondientes. Se considerarán las características de PetAdopt, sus requisitos funcionales y no funcionales, las necesidades de los interesados y las restricciones de tiempo y recursos.
+
+Esta etapa corresponde a las actividades **6.3.4.3.a y 6.3.4.3.b de ISO 12207**, complementadas por las prácticas **SP 1.1, SP 1.2 y SP 1.3 de CMMI**.
+
+Se utilizará una matriz cualitativa con escalas de probabilidad e impacto de 1 a 5. El producto de ambos valores determinará el nivel de prioridad de cada riesgo: bajo (1–5), medio (6–14) o alto (15–25). Los criterios de aceptación y escalamiento se documentarán en el PMP, estableciendo las condiciones para aprobar o revisar cada tratamiento.
+
+Como resultado, se obtendrá una estrategia de gestión de riesgos documentada y un conjunto de criterios comunes que servirán para evaluar los riesgos del proyecto.
+
+### 5.2. Identificación y registro de riesgos
+
+Una vez definidos los criterios, el equipo identificará los posibles eventos que puedan afectar los objetivos de PetAdopt. Para ello, se revisarán el modelo verbal, los requisitos del sistema, la estructura de desglose del trabajo (EDT), el cronograma y las características del dominio de adopción de mascotas.
+
+Se considerarán especialmente los riesgos relacionados con la exposición de información personal, la publicación de información fraudulenta por parte de refugios, la disponibilidad de la plataforma, la integridad de los procesos de adopción y los posibles retrasos en el desarrollo.
+
+Esta etapa corresponde a la actividad **6.3.4.3.c de ISO 12207** y a la práctica **SP 2.1 de CMMI**.
+
+Cada riesgo identificado se documentará mediante un Issue de GitHub, utilizando el formulario correspondiente y la etiqueta `riesgo`. El registro incluirá un identificador, descripción, causa, efecto, responsable y categoría. Estos Issues conformarán el Registro de Riesgos del proyecto y permitirán mantener la información centralizada y trazable.
+
+### 5.3. Análisis y priorización
+
+Posteriormente, los riesgos identificados serán evaluados mediante un análisis cualitativo de probabilidad e impacto. El equipo asignará valores de 1 a 5 a cada dimensión, justificando la evaluación según las condiciones particulares de PetAdopt.
+
+La prioridad se calculará mediante el producto de probabilidad e impacto. Los resultados se contrastarán con los umbrales definidos para establecer cuáles riesgos requieren acciones prioritarias y cuáles podrían aceptarse bajo condiciones controladas.
+
+Esta actividad se fundamenta en **6.3.4.3.c de ISO 12207** y en la práctica **SP 2.2 de CMMI**.
+
+Los resultados se registrarán en los Issues correspondientes y se consolidarán en la vista "Registro de Riesgos" de GitHub Projects, facilitando su consulta y seguimiento. La evaluación permitirá identificar los riesgos que podrían comprometer especialmente los requisitos de seguridad, rendimiento, disponibilidad y confiabilidad de la plataforma.
+
+### 5.4. Definición de estrategias y planes de tratamiento
+
+Con base en la priorización, el equipo definirá las respuestas más apropiadas para cada riesgo, considerando las estrategias de **evitar, transferir, mitigar o aceptar**, según su naturaleza y gravedad.
+
+Se establecerán medidas preventivas y planes de contingencia, indicando las acciones necesarias, sus responsables y las condiciones que activarían su ejecución. Por ejemplo, ante el riesgo de exposición de datos personales, se podrán proponer controles de acceso, protección de información sensible y pruebas de seguridad. Ante posibles retrasos, se considerará la reorganización de actividades y la priorización de funcionalidades críticas.
+
+Esta etapa corresponde a la actividad **6.3.4.3.d de ISO 12207**, complementada por las prácticas **SP 3.1 y SP 3.2 de CMMI**.
+
+Durante la presente entrega se documentarán las estrategias y los planes de acción. La implementación efectiva de las medidas se realizará durante los incrementos de desarrollo, según las decisiones y recursos aprobados por el equipo y los interesados correspondientes.
+
+### 5.5. Seguimiento, actualización y comunicación
+
+Durante la ejecución de PetAdopt se realizará seguimiento a los riesgos registrados, evaluando cambios en su probabilidad, impacto, prioridad y estado de tratamiento.
+
+Se prevé realizar una revisión al finalizar cada incremento del proyecto y revisiones adicionales cuando se presenten cambios significativos en el alcance, los requisitos o el cronograma. Estas revisiones permitirán identificar nuevos riesgos, verificar las acciones ejecutadas y evaluar la efectividad de los tratamientos adoptados.
+
+Esta etapa corresponde a las actividades **6.3.4.3.b y 6.3.4.3.e de ISO 12207**, y se relaciona con las prácticas **SP 1.3, SP 2.1, SP 2.2 y SP 3.2 de CMMI**.
+
+El seguimiento se realizará mediante GitHub Issues y la vista "Registro de Riesgos" del GitHub Project. Los responsables actualizarán la información de sus riesgos, mientras que el encargado de coordinar la gestión consolidará los cambios relevantes y los comunicará al equipo y a los interesados pertinentes.
+
+Los riesgos que superen los umbrales de aceptación serán revisados prioritariamente y se evaluará la necesidad de modificar su tratamiento o escalar las decisiones.
+
+### 5.6. Organización y control del proceso
+
+Para asegurar que la gestión de riesgos se desarrolle de manera organizada, el equipo aplicará las prácticas genéricas seleccionadas del objetivo **GG 2 — Institutionalize a Managed Process de CMMI**.
+
+Se establecerán acuerdos internos para la gestión de riesgos (GP 2.1), se incorporarán las actividades al PMP (GP 2.2), se identificarán los recursos necesarios (GP 2.3) y se asignarán responsabilidades (GP 2.4). También se realizará una revisión conjunta de los criterios y herramientas de registro (GP 2.5).
+
+El control de los documentos y registros se apoyará en el historial de GitHub (GP 2.6). Se considerará la participación de los interesados pertinentes (GP 2.7) y se establecerán mecanismos para monitorear el proceso (GP 2.8).
+
+Adicionalmente, se realizarán revisiones cruzadas entre integrantes para verificar la completitud y coherencia del registro (GP 2.9), y se prevé la presentación de los riesgos prioritarios al responsable general del proyecto para apoyar la toma de decisiones (GP 2.10).
+
+De esta manera, las prácticas genéricas se adaptan a la estructura y los recursos del equipo académico, manteniendo mecanismos básicos de planificación, responsabilidad, revisión y trazabilidad.
+
+### 5.7. Resultado de la implementación
+
+La integración de ISO/IEC/IEEE 12207:2017 y CMMI-DEV v1.3 permitirá establecer un procedimiento de gestión de riesgos consistente con los objetivos y características de PetAdopt.
+
+Como resultado de la planificación inicial, se obtendrán la estrategia de gestión, los criterios de evaluación, el Registro de Riesgos y los planes de respuesta correspondientes. Durante el desarrollo del proyecto se prevé utilizar estos elementos como base para realizar el tratamiento, seguimiento y actualización de los riesgos.
+
+La gestión de riesgos contribuirá a anticipar problemas que puedan afectar la calidad del software, el cumplimiento del cronograma, la seguridad de los usuarios y la confiabilidad del proceso de adopción, manteniendo la trazabilidad de las decisiones mediante las herramientas de GitHub.
+
 
 ---
 
