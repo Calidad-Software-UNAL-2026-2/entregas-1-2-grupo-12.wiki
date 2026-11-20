@@ -24,6 +24,7 @@ Dado que PetAdopt es una plataforma web orientada a facilitar los procesos de ad
 Para desarrollar esta gestión se realizará un ejercicio de adaptación normativa (tailoring), tomando como referencia el proceso de gestión de riesgos de ISO/IEC/IEEE 12207:2017 y las prácticas pertinentes del CMMI. La aplicación de estos referentes se ajustará al alcance académico del proyecto y a los recursos disponibles del equipo.
 
 Los riesgos identificados serán documentados en un registro centralizado mediante GitHub Issues. Cada riesgo tendrá un responsable, una valoración cualitativa de probabilidad e impacto, una estrategia de respuesta y un plan de acción. El registro permitirá establecer una línea base para apoyar las decisiones de planificación y servir como referencia durante la ejecución del proyecto.
+
 ---
 
 > El Registro de Riesgos completo (causa, efecto, responsable, análisis
