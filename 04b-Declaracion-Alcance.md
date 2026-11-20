@@ -84,7 +84,7 @@ La EDT está orientada a entregables y sigue el modelo de ciclo de vida incremen
 | 1.5 | Incremento 3 — Comunidad y administración | MOD-09 y MOD-10 (7 RF). Reseñas de adoptantes con interacción verificable, moderación, indicadores y catálogos. | 6.4.2 a 6.4.11 |
 | 1.6 | Cierre y lanzamiento | Pruebas finales del sistema completo, despliegue final, documentación y acta final. | 6.4.9, 6.4.10, 6.4.11, 6.1.2 |
 
-Los elementos del segundo nivel 1.3 a 1.6 serán los hitos del cronograma, y los paquetes de trabajo darán origen a sus actividades en el Paso 6.
+Los elementos del segundo nivel 1.2 a 1.6 son los hitos del cronograma (un Milestone por elemento), y cada paquete de trabajo dio origen a una actividad `[ACT-XX]` en el Paso 6. La gestión del proyecto (1.1) acompaña todo el ciclo y se trata como esfuerzo de gestión en la estimación.
 
 ## 7. Índice de entregables del proyecto
 
