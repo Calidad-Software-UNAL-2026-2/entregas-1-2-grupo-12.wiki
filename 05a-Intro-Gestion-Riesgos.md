@@ -92,14 +92,14 @@ Esta decisión permite mantener la coherencia entre la gestión de riesgos, el c
 
 #### Actividad 6.3.4.3.a — Planificar la gestión de riesgos
 
-| Cláusula | Tarea de la norma (paráfrasis) | Aplicación | Justificación para PetAdopt |
+| Cláusula | Tarea de la norma (paráfrasis) | Aplicación | Justificación |
 |---|---|---|---|
 | 6.3.4.3.a.1 | Definir la estrategia de gestión de riesgos. | Se aplica | Se establecerá el procedimiento de identificación, evaluación, priorización, respuesta y seguimiento de riesgos utilizando GitHub. |
 | 6.3.4.3.a.2 | Definir y documentar el contexto de gestión de riesgos. | Se aplica | Se considerarán los actores, los requisitos de calidad, el alcance, la duración estimada de seis meses y las restricciones del proyecto. |
 
 #### Actividad 6.3.4.3.b — Gestionar el perfil de riesgos
 
-| Cláusula | Tarea de la norma (paráfrasis) | Aplicación | Justificación para PetAdopt |
+| Cláusula | Tarea de la norma (paráfrasis) | Aplicación | Justificación |
 |---|---|---|---|
 | 6.3.4.3.b.1 | Definir umbrales de riesgo y condiciones de aceptación. | Se aplica | Se utilizará una matriz de probabilidad × impacto de cinco niveles, clasificando los riesgos como bajos (1–5), medios (6–14) y altos (15–25). |
 | 6.3.4.3.b.2 | Establecer y mantener un perfil de riesgos. | Se aplica | Se creará un registro mediante GitHub Issues que incluirá causas, consecuencias, responsables, valoraciones y estrategias de respuesta. |
@@ -107,7 +107,7 @@ Esta decisión permite mantener la coherencia entre la gestión de riesgos, el c
 
 #### Actividad 6.3.4.3.c — Analizar los riesgos
 
-| Cláusula | Tarea de la norma (paráfrasis) | Aplicación | Justificación para PetAdopt |
+| Cláusula | Tarea de la norma (paráfrasis) | Aplicación | Justificación |
 |---|---|---|---|
 | 6.3.4.3.c.1 | Identificar riesgos según las categorías definidas. | Se aplica | Se identificarán riesgos de seguridad, funcionamiento, rendimiento, disponibilidad, gestión y adopción responsable. |
 | 6.3.4.3.c.2 | Estimar la probabilidad y las consecuencias de cada riesgo. | Se aplica | Cada riesgo recibirá una valoración cualitativa de probabilidad e impacto de 1 a 5. |
@@ -116,7 +116,7 @@ Esta decisión permite mantener la coherencia entre la gestión de riesgos, el c
 
 #### Actividad 6.3.4.3.d — Tratar los riesgos
 
-| Cláusula | Tarea de la norma (paráfrasis) | Aplicación | Justificación para PetAdopt |
+| Cláusula | Tarea de la norma (paráfrasis) | Aplicación | Justificación |
 |---|---|---|---|
 | 6.3.4.3.d.1 | Identificar alternativas recomendadas para tratar los riesgos. | Se aplica | Se determinarán estrategias de evitar, transferir, mitigar o aceptar los riesgos, incluyendo planes de contingencia. |
 | 6.3.4.3.d.2 | Implementar las alternativas de tratamiento aprobadas por los interesados. | Se aplica parcialmente | Se definirán medidas y responsables, pero su implementación operativa se realizará durante el desarrollo de PetAdopt. |
@@ -125,7 +125,7 @@ Esta decisión permite mantener la coherencia entre la gestión de riesgos, el c
 
 #### Actividad 6.3.4.3.e — Monitorear los riesgos
 
-| Cláusula | Tarea de la norma (paráfrasis) | Aplicación | Justificación para PetAdopt |
+| Cláusula | Tarea de la norma (paráfrasis) | Aplicación | Justificación |
 |---|---|---|---|
 | 6.3.4.3.e.1 | Supervisar los riesgos y evaluar los cambios en su estado. | Se aplica parcialmente | Se establecerá una revisión periódica de probabilidad, impacto y estado de los riesgos durante cada incremento. |
 | 6.3.4.3.e.2 | Implementar y supervisar medidas para evaluar la efectividad de los tratamientos. | Se aplica parcialmente | Se propondrán indicadores de seguimiento. Su medición efectiva corresponderá a la ejecución del proyecto. |
@@ -153,6 +153,79 @@ La gestión de riesgos estará integrada con el modelo de ciclo de vida incremen
 De esta manera, el tailoring permite adaptar las prácticas normativas a las restricciones y necesidades del contexto académico sin descartar actividades relevantes para la gestión del proyecto.
 
 **Referencia normativa:** ISO/IEC/IEEE 12207:2017, sección 6.3.4, *Risk Management Process*, páginas 44–46.
+
+
+## 4. Tailoring de CMMI-DEV v1.3
+
+### 4.1. Selección del área de proceso
+
+Para complementar el proceso 6.3.4 de ISO/IEC/IEEE 12207:2017, se selecciona el área de proceso **Risk Management (RSKM)** de CMMI-DEV v1.3, perteneciente a la categoría de Gestión de Proyectos y asociada al nivel de madurez 3.
+
+Esta área permite establecer prácticas para anticipar problemas, identificar y evaluar riesgos y planificar acciones para reducir sus efectos sobre los objetivos del proyecto.
+
+Su aplicación en PetAdopt se orientará especialmente a los riesgos relacionados con la seguridad de los datos personales, la confiabilidad de los refugios, la integridad de las solicitudes de adopción, la disponibilidad del sistema y el cumplimiento del alcance, cronograma y presupuesto.
+
+### 4.2. Objetivos y prácticas específicas
+
+#### SG 1 — Prepare for Risk Management
+
+Objetivo: Establecer las condiciones necesarias para desarrollar una gestión de riesgos sistemática.
+
+| Práctica | Descripción (paráfrasis) | Aplicación | Justificación |
+|---|---|---|---|
+| SP 1.1 | Determinar las fuentes y categorías de riesgos. | Se aplica | Se clasificarán los riesgos en categorías de seguridad, funcionalidad, rendimiento, infraestructura, organización y negocio, considerando las particularidades de la adopción de mascotas. |
+| SP 1.2 | Definir los parámetros para analizar y categorizar riesgos. | Se aplica | Se utilizarán escalas de probabilidad e impacto de 1 a 5, umbrales de prioridad y criterios para determinar las respuestas requeridas. |
+| SP 1.3 | Establecer y mantener una estrategia de gestión de riesgos. | Se aplica | Se definirá un procedimiento para identificar, analizar, priorizar, tratar y monitorear los riesgos mediante GitHub Issues. |
+
+#### SG 2 — Identify and Analyze Risks
+
+Objetivo: Identificar y evaluar los riesgos que puedan comprometer los resultados del proyecto.
+
+| Práctica | Descripción (paráfrasis) | Aplicación | Justificación |
+|---|---|---|---|
+| SP 2.1 | Identificar y documentar los riesgos. | Se aplica | Se registrarán riesgos específicos de PetAdopt, incluyendo sus causas, consecuencias y responsables. |
+| SP 2.2 | Evaluar, categorizar y priorizar los riesgos identificados. | Se aplica | Se calculará la prioridad mediante probabilidad × impacto y se clasificará cada riesgo como bajo, medio o alto. |
+
+#### SG 3 — Mitigate Risks
+
+Objetivo: Desarrollar y ejecutar medidas para reducir los efectos de los riesgos identificados.
+
+| Práctica | Descripción (paráfrasis) | Aplicación | Justificación |
+|---|---|---|---|
+| SP 3.1 | Desarrollar planes de mitigación de riesgos. | Se aplica | Se definirán estrategias de respuesta, responsables, medidas preventivas y planes de contingencia para los riesgos registrados. |
+| SP 3.2 | Implementar los planes de mitigación de riesgos. | Se aplica parcialmente | Durante la entrega inicial se documentarán las acciones propuestas. Su implementación y evaluación efectiva se realizarían durante los incrementos de desarrollo. |
+
+### 4.3. Objetivo y prácticas genéricas
+
+Se selecciona el objetivo genérico **GG 2 — Institutionalize a Managed Process**, con las siguientes prácticas pertinentes para establecer y controlar la gestión de riesgos.
+
+| Práctica | Descripción (paráfrasis) | Aplicación | Justificación |
+|---|---|---|---|
+| GP 2.1 | Establecer una política organizacional. | Se aplica parcialmente | Se definirán acuerdos internos para registrar y gestionar riesgos. No se pretende establecer una política corporativa permanente. |
+| GP 2.2 | Planificar el proceso. | Se aplica | Se documentarán las actividades, criterios y mecanismos de seguimiento de riesgos dentro del PMP. |
+| GP 2.3 | Proporcionar recursos. | Se aplica | Se identificarán los recursos humanos y herramientas necesarios, principalmente los integrantes del equipo y GitHub. |
+| GP 2.4 | Asignar responsabilidades. | Se aplica | Se establecerá un responsable para cada riesgo y un integrante encargado de coordinar el registro. |
+| GP 2.5 | Capacitar a las personas. | Se aplica parcialmente | Se prevé una revisión conjunta de los criterios de evaluación y del uso del formulario de riesgos, sin implementar un programa formal de capacitación. |
+| GP 2.6 | Controlar los productos de trabajo. | Se aplica | Se utilizará el historial de GitHub para conservar la trazabilidad de cambios en los registros y documentación. |
+| GP 2.7 | Identificar e involucrar a los interesados. | Se aplica | Se considerarán los actores relevantes de PetAdopt y se definirán mecanismos de consulta para los riesgos que afecten sus necesidades. |
+| GP 2.8 | Monitorear y controlar el proceso. | Se aplica parcialmente | Se planificarán revisiones periódicas del registro y seguimiento de las medidas durante cada incremento. |
+| GP 2.9 | Evaluar objetivamente el cumplimiento. | Se aplica parcialmente | Se propone una revisión cruzada entre integrantes para verificar que los riesgos estén completos y cumplan los criterios definidos. |
+| GP 2.10 | Revisar el estado con la dirección. | Se aplica parcialmente | Se propone que el responsable de la gestión presente los riesgos prioritarios al equipo y al responsable general del proyecto. |
+
+### 4.4. Justificación general del tailoring de CMMI
+
+La selección del área de proceso RSKM permite complementar la estructura de gestión de riesgos de ISO/IEC/IEEE 12207:2017 con prácticas concretas para su implementación en PetAdopt.
+
+Se aplicarán las prácticas específicas orientadas a la preparación, identificación, análisis y planificación de respuestas. La implementación operativa de los planes de mitigación se considera parcial durante esta primera entrega, debido a que corresponde a la fase de planificación del proyecto.
+
+En cuanto a las prácticas genéricas, se selecciona GG 2 con adaptaciones proporcionales a un equipo académico de cinco integrantes. Se priorizan la definición de responsabilidades, la planificación, el control documental, la participación de interesados y el seguimiento del proceso mediante GitHub.
+
+Las actividades de institucionalización organizacional, capacitación formal y supervisión continua se adaptan para evitar estructuras administrativas innecesarias, conservando los mecanismos básicos de control y trazabilidad.
+
+Este tailoring permitirá que el registro de riesgos de PetAdopt sea consistente con el PMP, los requisitos de calidad, el alcance y el modelo de ciclo de vida incremental seleccionado.
+
+**Referencia normativa:** CMMI Product Team. (2010). *CMMI for Development, Version 1.3 (CMMI-DEV, V1.3)*. Software Engineering Institute, Carnegie Mellon University. Área Risk Management (RSKM), objetivos SG 1, SG 2, SG 3 y prácticas genéricas de GG 2.
+
 
 
 ---
