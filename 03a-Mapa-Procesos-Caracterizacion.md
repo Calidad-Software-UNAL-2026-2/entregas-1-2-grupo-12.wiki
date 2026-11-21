@@ -54,7 +54,7 @@ El proyecto sigue un **modelo de ciclo de vida incremental** (se justifica en [[
 |---|---|
 | 6.1.1 Adquisición | El equipo no adquiere productos ni servicios bajo un acuerdo propio. Los servicios externos (INT-01 a INT-04) se contratan con condiciones estándar del proveedor y su gestión queda dentro de 6.2.2. |
 | 6.2.3 Gestión del portafolio | Se gestiona un único proyecto; no hay un portafolio que priorizar. |
-| 6.2.4 Gestión de los recursos humanos | El equipo es fijo y está definido desde el inicio; no hay contratación ni rotación de personal. |
+| 6.2.4 Gestión de los recursos humanos | El equipo es fijo, de seis personas con roles definidos desde el inicio ([[08a-PMP]]); no hay contratación ni rotación de personal prevista. |
 | 6.2.6 Gestión del conocimiento | El conocimiento del proyecto queda en la wiki y en los Issues, que ya controla 6.3.5. No se justifica un proceso organizacional aparte. |
 | 6.3.3 Gestión de decisiones | Las decisiones del proyecto (paso entre incrementos, cambios de alcance) se toman dentro de 6.3.2 y se registran en los Issues. Un proceso independiente sería una carga excesiva para un equipo pequeño. |
 | 6.3.6 Gestión de la información | La información se publica y versiona en la wiki y el repositorio, lo que ya cubren 6.3.5 y 6.2.2. |
