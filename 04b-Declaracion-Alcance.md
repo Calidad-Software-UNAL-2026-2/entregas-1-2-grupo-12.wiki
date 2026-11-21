@@ -41,7 +41,7 @@ La meta de 500 adopciones y la comunidad activa son resultados del negocio que s
 
 ## 4. Qué NO entra en el alcance
 
-- **Operación y mantenimiento posteriores a la entrega** (procesos 6.4.12 y 6.4.13 de la ISO/IEC/IEEE 12207). Tras la aceptación final, la plataforma pasa al cliente, que asume su operación, el hospedaje y la corrección de defectos posteriores. Durante el proyecto, los defectos de un incremento se corrigen en el siguiente.
+- **Operación y mantenimiento posteriores a la entrega** (procesos 6.4.12 y 6.4.13 de la ISO/IEC/IEEE 12207). Tras la aceptación final, la plataforma pasa al cliente, que asume su operación, el hospedaje y la corrección de defectos posteriores, salvo los defectos ocultos cubiertos por la garantía de sesenta días del contrato ([[08b-Contrato]], Cláusula 15). Durante el proyecto, los defectos de un incremento se corrigen en el siguiente.
 - **Aplicaciones móviles nativas** (Android o iOS). Los dispositivos móviles se atienden con el diseño adaptable de la aplicación web.
 - **Pagos, cobros o donaciones.** La plataforma no incluye pasarela de pagos ni intermedia dinero en las adopciones.
 - **Logística física de la adopción**: entrega o transporte de la mascota y visitas domiciliarias. La plataforma registra la adopción, pero la entrega se hace fuera de ella.
