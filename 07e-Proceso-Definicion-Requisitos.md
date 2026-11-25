@@ -148,7 +148,7 @@ El equipo repasó la frontera del sistema: cinco roles que usan la interfaz web,
 
 Cada integrante tomó dos módulos y revisó sus requisitos con las características de la norma: necesario, sin ambigüedad, verificable, factible y trazable (**c.1**, **SP 3.3**). El analista de pruebas revisó que cada criterio de aceptación y cada métrica se pudieran probar (**GP 2.7**). Así se confirmaron las funciones (**b.1**, **SP 2.1**), los estados de cada entidad (**b.2**), las cuatro interfaces externas (**b.5 iii**, **SP 2.3**) y las restricciones tecnológicas del enunciado (**b.3**).
 
-La revisión encontró dos problemas que se resolvieron antes de la aprobación (**c.4**):
+Esta revisión debe detectar problemas como los dos siguientes, que la revisión cruzada del equipo ya encontró en la línea base del Paso 2 y que quedaron corregidos en los issues (**c.4**):
 
 - **RSG-03.** RF-29 pedía en el formulario de idoneidad datos del hogar y de la familia, pero el criterio de aceptación no exigía una autorización específica para ese tratamiento. Se agregó un criterio que la exige y se ligó RF-29 a RNF-11.
 - **RSG-02.** RF-13 ya impedía publicar a un refugio no verificado, pero la contingencia del riesgo pide además avisar a los adoptantes con solicitudes abiertas cuando se suspende un refugio falso. RF-38 ocultaba sus publicaciones, pero no avisaba a esos adoptantes. Se agregó ese criterio, de modo que la contingencia quedara en un requisito verificable y no solo en el registro de riesgos.
