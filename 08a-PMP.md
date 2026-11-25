@@ -94,12 +94,12 @@ Las tablas se identifican por la sección en que aparecen. Las principales son: 
 
 **Necesidad del negocio.** Las personas que quieren adoptar no tienen un lugar único y confiable para encontrar mascotas, y los refugios no tienen un canal para darlas a conocer y gestionar las solicitudes. Esto se traduce en seis necesidades del negocio ([[02c-Necesidades-Negocio]]):
 
-- **N-1:** conectar a adoptantes y refugios.
+- **N-1:** conectar a adoptantes y refugios mediante un canal digital único, accesible y eficiente.
 - **N-2:** aumentar las adopciones, con una meta de 500 en el primer año.
-- **N-3:** que la información publicada sea confiable.
-- **N-4:** que exista comunicación entre adoptantes y refugios.
-- **N-5:** un servicio rápido y accesible.
-- **N-6:** proteger los datos personales.
+- **N-3:** promover la adopción responsable y la confianza: refugios legítimos, evaluación de los adoptantes y seguimiento del bienestar de las mascotas.
+- **N-4:** construir una comunidad activa de adopción responsable.
+- **N-5:** ofrecer un servicio rápido, disponible, accesible e inclusivo.
+- **N-6:** proteger los datos personales y cumplir la Ley 1581 de 2012.
 
 **Propósito.** Entregar en seis meses una plataforma web operativa, construida en Python con Django y una base de datos SQL, que resuelva esas necesidades y cumpla los umbrales de calidad del enunciado.
 
