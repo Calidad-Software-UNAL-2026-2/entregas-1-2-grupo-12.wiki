@@ -513,7 +513,7 @@ El detalle normativo está en [[07e-Proceso-Definicion-Requisitos]] (6.4.3, RD y
 
 **Procedimiento ante una solicitud.**
 
-1. Se registra en un issue con el label `solicitud-cambio`. Este label hay que crearlo en el repositorio.
+1. Se registra en un issue con el label `solicitud-cambio`, con la descripción del cambio, su justificación y los elementos afectados.
 2. El líder del proyecto evalúa el impacto en PF, horas, cronograma (efecto sobre la ruta crítica), presupuesto y riesgos.
 3. Decide el comité de control de cambios (CCB): el líder del proyecto, el líder técnico y el representante del Contratante.
 4. Las opciones son tres: aprobar con cargo a la reserva de gestión, aprobar sustituyendo requisitos del incremento 3, o rechazar.
@@ -783,7 +783,7 @@ El responsable es el líder técnico (4.6.3).
 | 5.2.1 a 5.2.4 Actividades, cronograma, recursos y presupuesto (§5.5.2) | Cubierta | 04b, Issues ACT, Roadmap, 06b |
 | 5.2.5 Adquisiciones (§5.5.2.5) | Cubierta | 06b, 02e |
 | 6.1 Gestión de requisitos (§5.6.1) | Cubierta | 07e |
-| 6.2 Control de cambios de alcance (§5.6.2) | Cubierta; falta crear el label `solicitud-cambio` | 04c, 07e, RSG-13 |
+| 6.2 Control de cambios de alcance (§5.6.2) | Cubierta: label `solicitud-cambio` creado en el repositorio | 04c, 07e, RSG-13 |
 | 6.3 y 6.4 Control del cronograma y del presupuesto (§5.6.3 y §5.6.4) | Cubierta; los umbrales de SPI y CPI son nuevos | 06b, 07d |
 | 6.5 Aseguramiento de la calidad (§5.6.5) | Parcial | 03a (6.2.5, 6.3.8) |
 | 6.6 Subcontratistas (§5.6.6) | No aplica | — |
@@ -807,8 +807,7 @@ El responsable es el líder técnico (4.6.3).
 
 1. Realizar la sesión de Planning Poker y registrar su resultado en 06a.
 2. Asignar los roles de 4.6.2 a los integrantes del grupo en [[Home]].
-3. Crear el label `solicitud-cambio` en el repositorio.
-4. Completar la revisión cruzada de la página de firmas.
+3. Completar la revisión cruzada de la página de firmas.
 
 Las demás brechas (capacitación formal, plan de comunicaciones completo, SQAP, modelo de medición y plan de pruebas detallado) son propias de un proyecto académico en fase de propuesta. El plan las reconoce y define cuándo se cierran.
 
