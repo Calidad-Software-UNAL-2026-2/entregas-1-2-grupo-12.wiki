@@ -38,13 +38,15 @@ La cláusula 6.3.1.3 establece: *"The project shall implement the following acti
 
 #### 2.2 Actividad a) "Define the project."
 
-Esta actividad ya se aplicó en el Paso 4, siguiendo el ejemplo de referencia [[04a-Tailoring-Normativo-Planificacion-Proyecto]]. Sus resultados son las entradas de este ejercicio:
+Esta actividad ya se aplicó en los Pasos 3 y 4, siguiendo el ejemplo de referencia [[04a-Tailoring-Normativo-Planificacion-Proyecto]]. Sus resultados son las entradas de este ejercicio:
 
 | Tarea | Cita textual | Dónde quedó aplicada |
 |---|---|---|
 | a.1 | "Identify the project objectives and constraints." | [[04b-Declaracion-Alcance]], secciones 1 y 2 |
 | a.2 | "Define the project scope as established in the agreement." | [[04b-Declaracion-Alcance]], secciones 3 y 4 |
 | a.3 | "Define and maintain a life cycle model that is comprised of stages using the defined life cycle models of the organization." | [[04c-Modelo-Ciclo-Vida]] |
+| a.4 | "Establish a work breakdown structure (WBS) based on the deliverable products or the evolving architecture of the software system." | [[04b-Declaracion-Alcance]], sección 6 (EDT orientada a entregables) |
+| a.5 | "Define and maintain the processes that will be applied on the project." | [[03a-Mapa-Procesos-Caracterizacion]] (selección y *tailoring* de los 19 procesos) y páginas de *tailoring* 05a, 06a y 07a a 07e |
 
 #### 2.3 Actividad b) "Plan project and technical management."
 
@@ -72,7 +74,7 @@ Es la actividad central de este paso.
 
 | Decisión | Tareas | Cantidad |
 |---|---|---:|
-| Aplicada en el Paso 4 | a.1, a.2, a.3 | 3 |
+| Aplicada en los Pasos 3 y 4 | a.1, a.2, a.3, a.4, a.5 | 5 |
 | Se aplica | b.1, b.2, b.3, b.5, b.7, c.1 (adaptada), c.2, c.3 | 8 |
 | Se aplica parcialmente | b.4, b.6 | 2 |
 | No se aplica | — | 0 |
@@ -130,7 +132,7 @@ Se selecciona el objetivo genérico **GG 2 "Institucionalizar un proceso adminis
 
 El equipo institucionalizó la planificación como un proceso administrado (**GG 2**). Fijó como reglas internas usar dos técnicas de estimación, aplicar PERT a cada actividad y declarar reservas explícitas (**GP 2.1**). Definió la secuencia del trabajo: estimar, construir el cronograma, presupuestar y ajustar (**GP 2.2**). Declaró como recursos la hoja de cálculo de estimación, los Milestones, el formulario *Actividad de cronograma* y la vista Roadmap (**GP 2.3**), y antes de estimar repasó el material de clase sobre FPA y Planning Poker (**GP 2.5**).
 
-**Estimación del tamaño y del esfuerzo.** Con el alcance y la EDT del Paso 4 como entrada (**a.1** a **a.3**, **SP 1.1**, **SP 1.3**), el equipo midió el tamaño del producto con FPA (**SP 1.2**). De los 40 RF identificó 50 procesos elementales y 14 archivos lógicos, que suman 307 puntos de función sin ajustar. Con 14 características generales del sistema, que reflejan los umbrales exigentes de rendimiento, usabilidad y operación, el factor de ajuste fue 1,14, y el tamaño, 350 puntos de función. Con un factor de productividad de 12 horas por punto, el esfuerzo técnico estimado es de 4.200 horas; sumando un 10 % de gestión del proyecto, el total es de 4.620 horas, unos 25,4 meses-persona a 42 horas semanales (**SP 1.4**). En paralelo, los cinco desarrolladores estimarán las 40 historias con Planning Poker en una sesión del equipo. Las dos técnicas se contrastan por duración y no por horas, porque los puntos de historia no se convierten en tiempo con una tasa fija.
+**Estimación del tamaño y del esfuerzo.** Con el alcance y la EDT del Paso 4 como entrada (**a.1** a **a.5**, **SP 1.1**, **SP 1.3**), el equipo midió el tamaño del producto con FPA (**SP 1.2**). De los 40 RF identificó 50 procesos elementales y 14 archivos lógicos, que suman 307 puntos de función sin ajustar. Con 14 características generales del sistema, que reflejan los umbrales exigentes de rendimiento, usabilidad y operación, el factor de ajuste fue 1,14, y el tamaño, 350 puntos de función. Con un factor de productividad de 12 horas por punto, el esfuerzo técnico estimado es de 4.200 horas; sumando un 10 % de gestión del proyecto, el total es de 4.620 horas, unos 25,4 meses-persona a 42 horas semanales (**SP 1.4**). En paralelo, los cinco desarrolladores estimarán las 40 historias con Planning Poker en una sesión del equipo. Las dos técnicas se contrastan por duración y no por horas, porque los puntos de historia no se convierten en tiempo con una tasa fija.
 
 **Ajuste del plan a los recursos.** El equipo comparó el esfuerzo con su capacidad. Con el supuesto inicial de cinco personas a 160 horas mensuales, el esfuerzo ocupaba el 96 % de la capacidad, y al construir el cronograma con PERT y ruta crítica la duración esperada resultó de unos 136 días hábiles, frente a los 121 que deja el plazo una vez descontados los festivos (**SP 3.2**). En lugar de bajar el factor de productividad para ganar holgura, el equipo mantuvo la estimación y ajustó los recursos: amplió el equipo del proyecto a seis personas, cinco desarrolladores y un analista de pruebas, con la jornada máxima legal de 42 horas semanales (Ley 2101 de 2021). Con ese ajuste, la capacidad es de 6.098 horas, el esfuerzo ocupa el 76 % y la ruta crítica esperada es de 114,5 días hábiles, con una probabilidad cercana al 93 % de terminar dentro del plazo. Como la jornada ya está en el máximo legal, las horas extra no son una salida ante un retraso. Por eso el equipo revisó el cronograma contra el Registro de Riesgos y los criterios de paso de 04c (**SP 3.1**), mantuvo como riesgo alto el retraso del incremento 1, que concentra el 46 % del esfuerzo (RSG-07), y conservó la regla de renegociar el alcance del incremento 3 antes que recortar las pruebas finales.
 
