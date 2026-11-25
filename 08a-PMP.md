@@ -532,7 +532,7 @@ El detalle normativo está en [[07e-Proceso-Definicion-Requisitos]] (6.4.3, RD y
 | 0,90 ≤ SPI < 0,95 | Alerta | Reasignar personas desde actividades con holgura (por ejemplo, de ACT-06 a ACT-07, o de ACT-14 a ACT-13) |
 | SPI < 0,90 o reserva agotada | Fuera de control | Informar al Contratante y renegociar el alcance del incremento 3; nunca recortar las pruebas finales |
 
-**Adaptación razonada.** La guía de la norma (§6.2, literal n) advierte que agregar personas a un proyecto de software atrasado lo atrasa más. Por eso la reasignación solo mueve a integrantes que ya conocen el código, desde actividades con holgura, y no incorpora personal nuevo.
+**Adaptación razonada.** La guía de la norma (§6.3.2, literal n) advierte que agregar personas a un proyecto de software atrasado lo atrasa más. Por eso la reasignación solo mueve a integrantes que ya conocen el código, desde actividades con holgura, y no incorpora personal nuevo.
 
 ### 6.4 Plan de control del presupuesto
 
