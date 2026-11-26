@@ -16,7 +16,7 @@ Registren aquí el reparto antes de empezar.
 | | Paso 6 — estimación, cronograma y presupuesto |
 | | Paso 7 — proceso 1: |
 | | Paso 7 — proceso 2: |
-| | Paso 7 — proceso 3: |
+| Yiduar-DV | Paso 7 — proceso 3: 6.4.3 Definición de requisitos (07e) |
 
 ## Estado de la entrega
 
