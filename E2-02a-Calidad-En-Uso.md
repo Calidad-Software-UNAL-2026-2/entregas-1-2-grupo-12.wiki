@@ -1,22 +1,32 @@
-<html><head></head><body><h1>Entrega 2 · Paso 2a — Calidad en uso</h1>
-<blockquote>
-<p><strong>Tipo de documento:</strong> página de trabajo del equipo. Todo el Paso 2 se documenta en esta página. La calidad en uso siempre se define para <strong>un usuario, una tarea y un contexto</strong> determinados (ISO/IEC 25010:2011 y medidas de la ISO/IEC 25022:2016).</p>
-</blockquote>
-<hr>
-<h2>1. Escenarios de uso</h2>
-<p>Cada escenario indica el <strong>actor</strong> (de la Entrega 1, página [[02b-Actores]]), la <strong>tarea</strong> que realiza y las <strong>condiciones</strong> en que la realiza (dispositivo, entorno, restricciones del dominio). Cada medida de la sección 3 se asocia a uno de estos escenarios; un mismo escenario puede servir para varias medidas.</p>
-
-Escenario | Actor | Tarea | Condiciones
--- | -- | -- | --
-ESC-01 | ROL-02 Adoptante, en su primera visita a la plataforma | Buscar una mascota con dos filtros (especie y municipio) y enviar una consulta al refugio que la publicó (RF-18 #29, RF-19 #30 y RF-25 #36). Son las dos tareas de RNF-08 #60. | Desde su celular, con pantalla de 360 px o más y conexión móvil. Sin instrucciones ni ayuda: es un usuario del público general que llega a la plataforma por primera vez.
-ESC-02 | ROL-03 Administrador de refugio (o ROL-04 Colaborador) | Publicar una mascota con su ficha completa y tres fotografías (RF-13 #24 y RF-16 #27). | Desde el computador del refugio o desde un celular, con fotos tomadas en el lugar. Lo hace un voluntario con poco tiempo y sin formación técnica, varias veces por semana. Participan los refugios piloto que convoca el Contratante ([[08b-Contrato]], Cláusula 12).
-ESC-03 | ROL-02 Adoptante con discapacidad visual | Buscar una mascota y consultar su ficha completa, incluidas las descripciones de las fotos (RF-18 #29 y RF-17 #28). | En computador, con un lector de pantalla y solo el teclado. Es el contexto de inclusión que exigen el enunciado y RNF-06 #58 (WCAG 2.1 nivel AA).
-
-
-<p><strong>Nota sobre la selección de medidas (ISO/IEC 25022, cláusula 2).</strong> La norma recomienda usar, para cada característica seleccionada, todas sus medidas generales (G), o justificar las que se excluyen:</p>
-<ul>
-<li><strong>Efectividad.</strong> Ef-3-G (errores en una tarea), Ef-4-G (tareas con errores) y Ef-5-G (intensidad de error) se registran en la misma hoja de observación de Ef-1-G, como datos de diagnóstico para corregir la interfaz. No llevan umbral propio, porque RNF-08 fija el criterio en las tareas completadas.</li>
-<li><strong>Eficiencia.</strong> Ey-1-G es la única medida general.</li>
-<li><strong>Satisfacción.</strong> SUs-3-G a SUs-6-G (uso discrecional, uso de funciones y quejas) requieren datos de operación real, que llegan después de la entrega. STr-1-G, SPl-1-G y SCo-1-G requieren cuestionarios psicométricos adicionales; el SUS, exigido por el enunciado, ya cubre la confianza en su ítem 9. SUs-2-G (satisfacción con funciones) se descarta porque usaría un cuestionario no validado.</li>
-<li><strong>Cobertura del contexto.</strong> CCm-1-G es la única medida general.</li>
-</ul></body></html>
+# Entrega 2 · Paso 1a — Selección de características de calidad de producto
+ 
+> **Tipo de documento:** página de trabajo del equipo. La caracterización y las medidas de cada característica seleccionada se gestionan con Issues (`[CAR-XX]` y `[MED-XX]`) y se ven agrupadas en la vista **Plan de Medición** del Project.
+ 
+---
+ 
+## 1. Selección (ISO/IEC 25010:2011)
+ 
+Para el plan de calidad de PetAdopt se seleccionan cuatro de las ocho características del modelo ISO/IEC 25010:2011, considerando los requisitos no funcionales definidos en la Entrega 1, las necesidades de los interesados y los riesgos asociados con el funcionamiento de una plataforma web de adopción de mascotas.
+ 
+Se priorizan las características cuya medición permite evaluar aspectos críticos de la experiencia de adoptantes y refugios, la protección de la información y la continuidad del servicio.
+ 
+| Característica ISO 25010:2011 | ¿Se incluye? | Justificación para PetAdopt | RNF relacionados | Issue `[CAR-XX]` |
+|---|---|---|---|---|
+| Adecuación funcional | No | Aunque la corrección y completitud de las funcionalidades son importantes, la Entrega 1 ya establece 40 requisitos funcionales con criterios de aceptación. Se priorizan características no funcionales que representan riesgos particularmente relevantes para los usuarios. Esta exclusión corresponde únicamente al alcance del plan de medición. | RF-01 a RF-40 | — |
+| Eficiencia de desempeño | Sí | La búsqueda de mascotas debe responder en máximo 2 segundos y las páginas cargar en menos de 3 segundos, incluso en conexiones lentas. Además, la plataforma debe soportar 1.000 usuarios simultáneos. Su medición permitirá evaluar tiempos de respuesta, capacidad y uso eficiente de recursos. | RNF-01, RNF-02, RNF-03, RNF-05, RNF-17 | #109 `[CAR-01]` |
+| Compatibilidad | No | PetAdopt requiere servicios externos, como notificaciones y monitoreo. Sin embargo, se priorizan las características directamente relacionadas con seguridad, rendimiento y experiencia de uso. Las integraciones seguirán sujetas a verificación, aunque no se establezcan medidas específicas de compatibilidad en este plan. | Requisitos de interfaz | — |
+| Usabilidad | Sí | La plataforma debe ser intuitiva para adoptantes y administradores de refugios. Además, debe cumplir WCAG 2.1 nivel AA y alcanzar una puntuación SUS mínima de 80. Su medición permitirá evaluar la facilidad de aprendizaje, accesibilidad y manejo de la plataforma. | RNF-06, RNF-07, RNF-08 | #110 `[CAR-02]` |
+| Fiabilidad | Sí | La disponibilidad del sistema debe ser como mínimo del 99 %. Adicionalmente, se requieren copias de seguridad y mecanismos de recuperación ante fallos. Estas condiciones son importantes para conservar solicitudes de adopción y garantizar la continuidad del servicio. | RNF-04, RNF-15 | #111 `[CAR-03]` |
+| Seguridad | Sí | PetAdopt administra información personal de adoptantes y refugios, incluyendo formularios de idoneidad. Es necesario garantizar la confidencialidad de los datos, el control de acceso según los roles, el cifrado de información y la protección frente a vulnerabilidades. | RNF-09, RNF-10, RNF-11, RNF-12, RNF-16 | #112 `[CAR-04]` |
+| Mantenibilidad | No | El código estructurado, la documentación y las pruebas son importantes para futuras modificaciones. Sin embargo, este plan prioriza características con impacto directo en el funcionamiento y la experiencia de los usuarios. La mantenibilidad continúa siendo exigible mediante el RNF-13 y podrá complementarse con indicadores del proceso de desarrollo. | RNF-13 | — |
+| Portabilidad | No | Aunque PetAdopt debe funcionar en diferentes navegadores y tamaños de pantalla, la migración del software entre entornos no constituye una prioridad inicial de medición. La compatibilidad con navegadores y la adaptación a pantallas seguirán siendo verificadas según el RNF-14. | RNF-14 | — |
+ 
+### Justificación general
+ 
+La selección de Eficiencia de desempeño, Usabilidad, Fiabilidad y Seguridad responde a las necesidades principales del dominio de PetAdopt: facilitar la búsqueda y adopción de mascotas, proteger los datos de los participantes y garantizar un servicio accesible y confiable.
+ 
+Las características no seleccionadas no se consideran irrelevantes ni se eliminan de los requisitos del proyecto. Su exclusión representa una priorización del plan de medición, manteniendo los compromisos establecidos en la Entrega 1.
+ 
+Cada característica seleccionada tiene su caracterización específica del dominio en el issue `[CAR-XX]` indicado en la tabla, y sus medidas de calidad basadas en la ISO/IEC 25023:2016 (objetivo GQM, métrica operativa y umbral justificado) como sub-issues `[MED-XX]`, visibles en la vista **Plan de Medición** del Project.
+ 
+Claude ha terminado la respuesta
