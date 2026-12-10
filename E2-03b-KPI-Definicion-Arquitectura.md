@@ -12,8 +12,6 @@
 
 ## 2. Objetivo GQM
 
-*"Analizar [el proceso] con el propósito de [controlarlo / mejorarlo] con respecto a [foco], desde el punto de vista de [rol del proyecto], en el contexto de [proyecto]."*
-
 > **Objetivo:** Analizar el proceso de Definición de la arquitectura con el propósito de controlarlo con respecto a la cobertura y la comprobación temprana de los requisitos de calidad que dependen de él, desde el punto de vista del líder técnico, en el contexto del proyecto PetAdopt, una plataforma web de adopción de mascotas desarrollada en Django y SQL en tres incrementos durante seis meses.
 
 ## 3. Preguntas
