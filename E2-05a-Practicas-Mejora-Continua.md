@@ -3,9 +3,7 @@
 > **Tipo de documento:** página de trabajo del equipo. Todo el Paso 5 se documenta en esta página.
 
 ---
-
-Seleccione **como mínimo tres (3) prácticas** que el equipo aplicará en el proyecto, con **al menos una técnica y una de gestión**. Cada práctica se elige porque **impacta al menos un KPI del Paso 3**. Fuentes de referencia: lo visto en clase y las prácticas del CMMI (incluidas las de los ejercicios de *tailoring* de la Entrega 1).
-
+ 
 El equipo selecciona seis prácticas: tres técnicas y tres de gestión. Todas encajan en el modelo incremental de [[04c-Modelo-Ciclo-Vida]], porque se repiten en cada incremento o en cada semana, y salen de prácticas CMMI que ya se adoptaron en el *tailoring* de la Entrega 1 (07c, 07d y 07e) o del ciclo PDCA del Paso 4. Entre todas cubren los 12 KPI del Paso 3 (ver la tabla de cobertura al final).
 
 | Práctica | Naturaleza (técnica o de gestión) | Descripción de cómo se aplicará en el proyecto | Proceso que refuerza (mapa de procesos) | KPI que impacta (y enlace a su página `E2-03b-KPI-<Proceso>` o la que corresponda) |
