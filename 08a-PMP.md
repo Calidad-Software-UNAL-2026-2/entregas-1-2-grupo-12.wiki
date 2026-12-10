@@ -2,6 +2,16 @@
 
 > Este plan sigue el formato de la Figura 1 de la ISO/IEC/IEEE 16326:2009 (§5). Cada sección resume con redacción propia lo que el proyecto ya decidió en los Pasos 1 a 7, y enlaza a la página, al Issue o a la vista del Project donde está el detalle. Las secciones que el proyecto no cubre, o cubre solo en parte, se declaran como **brechas** en la propia sección y se consolidan en el Anexo A.
 
+## Historial de revisiones
+
+| Versión | Fecha | Secciones que cambiaron | Por qué |
+|---|---|---|---|
+| 1.0 | 20 de noviembre de 2026 | Documento completo | Primera versión, presentada en la Entrega 1. Consolida los Pasos 1 a 7 con la estructura de la ISO/IEC/IEEE 16326:2009 y declara las brechas. |
+| 1.1 | 25 de noviembre de 2026 | 1.1.1 (necesidades N-1 a N-6), 6.2 y Anexo A (label `solicitud-cambio`), 6.3 (cita de la norma) | Revisión cruzada de un integrante distinto del autor: las necesidades se alinearon con [[02c-Necesidades-Negocio]], se registró que el label de cambios ya existe y se corrigió la referencia a la ISO/IEC/IEEE 16326. |
+| 2.0 | 9 de diciembre de 2026 | Portada, 4.2, 5.1.1, 6.3, 6.5, 8.7, Anexo A y Anexo B | Entrega 2. El plan incorpora el plan de calidad: medidas de calidad del producto y en uso, KPI de los procesos críticos, el ciclo PDCA y las prácticas de mejora continua. El plan de medición cierra la brecha de 8.7. El PDCA sobre el retraso de ACT-07 cambió el plan de estimación (5.1.1) y el control del cronograma (6.3). |
+
+El contrato ([[08b-Contrato]]) no cambia en la versión 2.0. El detalle de cada cambio, con autor y fecha, está en el historial de la propia wiki (pestaña *History*), que permite comparar esta versión con la de la Entrega 1 (sección 1.2).
+
 ---
 
 ## Portada
@@ -10,8 +20,8 @@
 |---|---|
 | Proyecto | PetAdopt — plataforma web de adopción de mascotas |
 | Documento | Plan de Gestión del Proyecto (PMP) |
-| Identificador | PMP-PETADOPT, versión 1.0 (línea base de la propuesta) |
-| Fecha de emisión | Noviembre de 2026 |
+| Identificador | PMP-PETADOPT, versión 2.0 (línea base de la propuesta actualizada con el plan de calidad) |
+| Fecha de emisión | Versión 1.0: noviembre de 2026. Versión 2.0: diciembre de 2026 |
 | Organización emisora | Grupo 12 Consultores (contratista) |
 | Organización adquirente | El Contratante (cliente de PetAdopt) |
 | Norma de referencia | ISO/IEC/IEEE 16326:2009 |
@@ -33,15 +43,6 @@
 | | 6 y 7 | |
 | | 8.1 a 8.5 | |
 | | 8.6 a 9 y anexos | |
-
-## Historial de cambios
-
-| Versión | Fecha | Cambios | Páginas afectadas |
-|---|---|---|---|
-| 0.1 a 0.7 | Pasos 1 a 7 | Construcción de los insumos del plan: requisitos, mapa de procesos, alcance, ciclo de vida, riesgos, estimación, cronograma, presupuesto y aplicación normativa | Páginas 01 a 07 de la wiki |
-| 1.0 | Noviembre de 2026 | Consolidación del PMP según la ISO/IEC/IEEE 16326:2009 y declaración de brechas | Este documento |
-
-El historial detallado de cada versión, con autor y fecha, es el de la propia wiki (pestaña *History* de cada página), que funciona como registro de cambios bajo gestión de la configuración (sección 1.2).
 
 ## Prefacio
 
@@ -272,13 +273,15 @@ El *tailoring* de los procesos de la norma está en 03a (selección), 05a, 06a y
 
 ### 4.2 Plan de mejora de procesos
 
-**Cobertura: parcial.** Los Pasos 1 a 7 dejaron tres mecanismos de mejora dentro del proyecto:
+**Cobertura: cubierta para el proyecto (versión 2.0).** Los Pasos 1 a 7 dejaron tres mecanismos de mejora, y la Entrega 2 agregó dos:
 
 - **Revisión del modelo de ciclo de vida.** 6.2.1 revisa el modelo al cierre de cada incremento ([[04c-Modelo-Ciclo-Vida]]).
 - **Análisis de causa raíz.** Las anomalías de implementación se analizan en el punto de control con 6.3.2 y 6.3.8 ([[07d-Proceso-Implementacion]], tarea c.1).
 - **Lecciones aprendidas.** Cada lección corrige la estimación del incremento siguiente. Por ejemplo, el mayor esfuerzo de los formularios con varios archivos ajusta la estimación de MOD-08 (07d, sección 4.5).
+- **Ciclo PDCA.** Es el mecanismo formal de mejora del proyecto (en CMMI, Análisis y Resolución de Causas). Se activa cuando un KPI de los procesos críticos cruza su umbral de alerta (sección 6.5). Cada ciclo tiene disparo, diagrama de Ishikawa, cinco porqués, hipótesis de causa raíz, plan de acción, verificación contra la línea base y estandarización. El primer ciclo, sobre el retraso de ACT-07, está en [[E2-04a-Ciclo-PDCA]] y cambió las secciones 5.1.1 y 6.3 de este plan.
+- **Prácticas de mejora continua.** Seis hábitos técnicos y de gestión, cada uno ligado a los KPI que impacta: prueba técnica previa, revisión de pares con lista de chequeo y plazo, verificación local de los criterios de código, validación de criterios con el cliente en cada incremento, seguimiento semanal con tablero de KPI y retrospectiva de cierre de incremento ([[E2-05a-Practicas-Mejora-Continua]]).
 
-**Brecha.** No existe un plan formal para evaluar periódicamente los procesos ni para llevar las mejoras al nivel de la organización. Es una limitación esperable: la consultora no tiene procesos organizacionales previos, y por eso 6.2.6 Gestión del conocimiento no se seleccionó.
+**Brecha.** No existe un plan para llevar las mejoras al nivel de la organización. Es una limitación esperable: la consultora no tiene procesos organizacionales previos, y por eso 6.2.6 Gestión del conocimiento no se seleccionó.
 
 ### 4.3 Plan de infraestructura
 
@@ -386,6 +389,7 @@ R = responsable de ejecutar, A = aprueba, C = consultado, I = informado.
 | Costo | Esfuerzo × COP 70.000/h, más costos no laborales y reservas |
 | Herramientas | Hoja *PetAdopt-Estimacion-Esfuerzos.xlsx*, con todos los resultados calculados por fórmulas |
 | Reestimación | En cada punto de control, con las horas reales consumidas (valor ganado) y con el tamaño de los cambios aprobados medido en PF |
+| Ajuste por dificultad técnica (versión 2.0) | El FPA mide el tamaño funcional, no la dificultad técnica. Para las funciones que usan un componente técnico que el equipo no ha usado en el proyecto, la estimación se complementa con una estimación de tres valores hecha después de una prueba técnica de máximo un día. Es el cambio que se estandarizó en el ciclo PDCA ([[E2-04a-Ciclo-PDCA]]) y la práctica PR-1 de [[E2-05a-Practicas-Mejora-Continua]] |
 
 **Brecha.** La sesión de Planning Poker está pendiente. Hasta realizarla, la estimación descansa en una sola técnica y no se puede contrastar. El resultado se registrará en [[06a-Intro-Estimacion]].
 
@@ -522,7 +526,7 @@ El detalle normativo está en [[07e-Proceso-Definicion-Requisitos]] (6.4.3, RD y
 
 ### 6.3 Plan de control del cronograma
 
-- **Medición.** Cada semana, el responsable de cada actividad crítica compara las horas consumidas con su PERT. En cada hito se calcula el SPI con el valor ganado.
+- **Medición.** Cada semana, el responsable de cada actividad crítica compara las horas consumidas con su PERT. En cada hito se calcula el SPI con el valor ganado. Desde la versión 2.0, el retraso proyectado de cada actividad crítica se reporta también por función abierta (KPI-1 de [[E2-03c-KPI-Implementacion]]). Si supera la desviación estándar de la actividad, se abre un ciclo PDCA (sección 4.2).
 - **Criterio objetivo de hito.** Un hito se da por cumplido solo con su acta firmada (5.2.2). Las actividades se marcan como terminadas cuando su *pull request* está integrado y verificado, no por porcentaje declarado.
 - **Reserva de cronograma.** Los 6,5 días hábiles de reserva se vigilan como un amortiguador. Si en un punto de control se ha consumido más de la mitad, se activa una acción correctiva.
 
@@ -549,6 +553,7 @@ Los mecanismos para medir y controlar la calidad de procesos y productos son:
 - **Aseguramiento independiente.** 6.3.8 verifica, a cargo del analista de pruebas, que se cumplan la estrategia de implementación, las revisiones de pares y la Ley 1581.
 - **Controles en el código.** La integración continua bloquea lo que incumple RNF-13.
 - **Revisiones conjuntas.** Se hacen en cada punto de control.
+- **Indicadores de los procesos críticos (versión 2.0).** 6.4.4 Definición de la arquitectura, 6.4.7 Implementación y 6.4.3 Definición de requisitos se controlan con 12 KPI, cada uno con meta y umbral de alerta ([[E2-03b-KPI-Definicion-Arquitectura]], [[E2-03c-KPI-Implementacion]] y [[E2-03d-KPI-Definicion-Requisitos]]). Un KPI que cruza su umbral dispara un ciclo PDCA (4.2).
 - **Evaluación de proveedores.** §5.6.5 la exige. Antes de contratar, se revisan las condiciones de cada servicio externo (5.2.5). Durante el proyecto, el monitoreo (INT-04) mide la disponibilidad del hosting.
 
 El plan detallado está en 8.6.
@@ -714,7 +719,17 @@ El responsable es el líder técnico (4.6.3).
 | ¿La revisión frena la ruta crítica? | Tiempo de espera de los *pull requests*, defectos que escapan a la revisión | GitHub, semanal | 07d, VER SP 2.3 |
 | ¿La estimación fue buena? | Horas reales por PF frente a 12 h/PF | Por incremento | Reestimación (5.1.1) |
 
-**Brecha parcial.** Las medidas están definidas, pero falta el modelo formal de medición. No están definidos, según ISO/IEC 15939 o el enfoque GQM, la función de medición de cada medida, sus criterios de decisión ni su relación con las medidas de calidad del producto de ISO/IEC 25023 y de calidad en uso de ISO/IEC 25022. Se completará cuando se desarrolle el plan de métricas de calidad.
+**Plan de medición de calidad (versión 2.0).** La Entrega 2 construyó el modelo de medición con el enfoque GQM en tres niveles. Cada medida tiene su objetivo, su función de medición, su escala, su umbral y su momento de recolección:
+
+| Nivel | Norma o modelo | Contenido | Dónde está |
+|---|---|---|---|
+| Calidad del producto | ISO/IEC 25010 y 25023 | 4 características (eficiencia de desempeño, usabilidad, fiabilidad y seguridad) y 8 medidas, cada una con su código de la 25023 | [[E2-01a-Seleccion-Caracteristicas]], issues `[CAR-XX]` y `[MED-XX]`, vista "Plan de Medición" del Project |
+| Calidad en uso | ISO/IEC 25010 y 25022 | Escenarios de uso y medidas de calidad en uso por característica | [[E2-02a-Calidad-En-Uso]] |
+| Calidad del proceso | GQM | 12 KPI de los tres procesos críticos, con meta y umbral de alerta | [[E2-03b-KPI-Definicion-Arquitectura]], [[E2-03c-KPI-Implementacion]] y [[E2-03d-KPI-Definicion-Requisitos]] |
+
+Los KPI de proceso se revisan en la reunión semanal (8.1), y las medidas de producto y de calidad en uso, en la verificación y la validación de cada incremento (8.9).
+
+**Brecha parcial restante.** No se adopta formalmente la ISO/IEC 15939; el modelo de medición sigue el enfoque GQM visto en clase.
 
 ### 8.8 Revisiones y auditorías
 
@@ -771,7 +786,7 @@ El responsable es el líder técnico (4.6.3).
 | 1.2 Evolución del plan (§5.1.2) | Cubierta | Historial de la wiki |
 | 2 Referencias (§5.2) y 3 Definiciones (§5.3) | Cubierta | Este documento |
 | 4.1 Modelo de procesos (§5.4.1) | Cubierta | 03a, 04c |
-| 4.2 Mejora de procesos (§5.4.2) | Parcial | 04c, 07d |
+| 4.2 Mejora de procesos (§5.4.2) | Cubierta para el proyecto desde la versión 2.0 (PDCA y prácticas); sin mejora a nivel de la organización | 04c, 07d, E2-04a, E2-05a |
 | 4.3 Infraestructura (§5.4.3) | Cubierta | 03a (6.2.2), 06b |
 | 4.4 Métodos, herramientas y técnicas (§5.4.4) | Cubierta | 06a, 07c, 07d, 07e |
 | 4.5 Aceptación del producto (§5.4.5) | Cubierta | 04c, Issues RNF |
@@ -785,7 +800,7 @@ El responsable es el líder técnico (4.6.3).
 | 6.1 Gestión de requisitos (§5.6.1) | Cubierta | 07e |
 | 6.2 Control de cambios de alcance (§5.6.2) | Cubierta: label `solicitud-cambio` creado en el repositorio | 04c, 07e, RSG-13 |
 | 6.3 y 6.4 Control del cronograma y del presupuesto (§5.6.3 y §5.6.4) | Cubierta; los umbrales de SPI y CPI son nuevos | 06b, 07d |
-| 6.5 Aseguramiento de la calidad (§5.6.5) | Parcial | 03a (6.2.5, 6.3.8) |
+| 6.5 Aseguramiento de la calidad (§5.6.5) | Parcial; desde la versión 2.0, con KPI de los procesos críticos | 03a (6.2.5, 6.3.8), E2-03b a E2-03d |
 | 6.6 Subcontratistas (§5.6.6) | No aplica | — |
 | 6.7 Cierre (§5.6.7) | Parcial | 04b (1.6) |
 | 7 Entrega del producto (§5.7) | Cubierta | 04b, 04c |
@@ -797,7 +812,7 @@ El responsable es el líder técnico (4.6.3).
 | 8.5.1 Documentación (§5.8.5.1) | Cubierta | 04b (entregables) |
 | 8.5.2 Comunicación y publicidad (§5.8.5.2) | **Brecha**; se propone un mínimo | — |
 | 8.6 Aseguramiento de la calidad (§5.8.6) | Parcial: no hay SQAP aparte | 03a, 07d |
-| 8.7 Medición (§5.8.7) | Parcial: falta el modelo de medición (15939 / GQM, 25022 / 25023) | Issues RNF, 06b |
+| 8.7 Medición (§5.8.7) | Cubierta desde la versión 2.0: modelo GQM con ISO/IEC 25023, 25022 y KPI de proceso; no se adopta la 15939 | Issues RNF, 06b, E2-01a a E2-03d |
 | 8.8 Revisiones y auditorías (§5.8.8) | Cubierta | 04c, 07c, 07d, 07e |
 | 8.9 Verificación y validación (§5.8.9) | Parcial: falta el plan de pruebas detallado | 03a, 04c |
 | 9 Planes adicionales (§5.9) | Parcial | Ver la sección 9 |
@@ -809,7 +824,7 @@ El responsable es el líder técnico (4.6.3).
 2. Asignar los roles de 4.6.2 a los integrantes del grupo en [[Home]].
 3. Completar la revisión cruzada de la página de firmas.
 
-Las demás brechas (capacitación formal, plan de comunicaciones completo, SQAP, modelo de medición y plan de pruebas detallado) son propias de un proyecto académico en fase de propuesta. El plan las reconoce y define cuándo se cierran.
+Las demás brechas (capacitación formal, plan de comunicaciones completo, SQAP y plan de pruebas detallado) son propias de un proyecto académico en fase de propuesta. El plan las reconoce y define cuándo se cierran.
 
 ## Anexo B. Correspondencia entre los pasos de la entrega y las secciones del PMP
 
@@ -822,3 +837,9 @@ Las demás brechas (capacitación formal, plan de comunicaciones completo, SQAP,
 | 5 Gestión de riesgos | 8.3, 6.4 (contingencia), 5.2.5 |
 | 6 Estimación, cronograma y presupuesto | 1.1.4, 5.1.1, 5.1.2, 5.2.2 a 5.2.4, 6.3, 6.4 |
 | 7 Aplicación normativa | 4.4, 6.1, 8.1, 8.2, 8.4, 8.6, 8.9 |
+| Entrega 2 · 1 Calidad del producto | 8.7 |
+| Entrega 2 · 2 Calidad en uso | 8.7 |
+| Entrega 2 · 3 KPI de los procesos críticos | 6.5, 8.7 |
+| Entrega 2 · 4 Ciclo PDCA | 4.2, 5.1.1, 6.3 |
+| Entrega 2 · 5 Prácticas de mejora continua | 4.2, 5.1.1 |
+| Entrega 2 · 6 Actualización del PMP | Historial de revisiones |
