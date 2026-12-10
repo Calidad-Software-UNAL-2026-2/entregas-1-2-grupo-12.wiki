@@ -61,6 +61,8 @@ El propósito del proceso (§6.4.7.1) es *"to realize a specified system element
 | vii) "creation of manual or automated test procedures to verify that a software unit meets its requirements before creation of the software unit (test‐driven development)" | **Se aplica parcialmente** | Las pruebas se escriben antes del código solo para las reglas críticas: la autorización por rol (RNF-12), el acceso a las solicitudes (RNF-16) y la validación del formulario de idoneidad. Para el resto, las pruebas acompañan al código en el mismo *pull request*. |
 | viii) "comprehensive or specialized life cycle development and support environments for realizing and managing requirements, models and prototypes, deliverable system or software elements, and test specifications and test cases" | **Se aplica** | GitHub concentra los requisitos (Issues), el código, la revisión (*pull requests*) y la integración continua que ejecuta las pruebas y mide RNF-13. |
 
+**Criterio de entrada para las actividades críticas (agregado en la Entrega 2).** Como resultado del ciclo PDCA sobre el retraso de ACT-07 ([[E2-04a-Ciclo-PDCA]]), la estrategia de implementación incluye una regla más. Antes de iniciar una actividad crítica, el equipo identifica los componentes técnicos que no ha usado en el proyecto. Si hay alguno, hace una prueba técnica de máximo un día y estima por separado, con tres valores, las funciones que lo usan. La regla se aplica desde ACT-13 (MOD-07) y corresponde a la práctica PR-1 de [[E2-05a-Practicas-Mejora-Continua]].
+
 ### b) "Perform implementation."
 
 | Actividad / tarea de la norma | Decisión | Justificación |
