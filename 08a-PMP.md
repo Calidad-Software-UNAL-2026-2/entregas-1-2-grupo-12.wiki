@@ -38,11 +38,12 @@ El contrato ([[08b-Contrato]]) no cambia en la versión 2.0. El detalle de cada 
 
 | Integrante (usuario de GitHub) | Secciones que revisa | Fecha |
 |---|---|---|
-| | 1, 2 y 3 | |
-| | 4 y 5 | |
-| | 6 y 7 | |
-| | 8.1 a 8.5 | |
-| | 8.6 a 9 y anexos | |
+| jgomezgr | 1, 2 y 3 | |
+| JLopezSep | 4 y 5 | |
+| Yiduar-DV | 6, 7 y anexos A y B | |
+| angomezz | 8 y 9 | 10 de diciembre de 2026 |
+
+El redactor y consolidador del PMP es dagonzr; por eso no figura como revisor.
 
 ## Prefacio
 
@@ -602,7 +603,7 @@ A esas actividades el plan agrega:
 **Dirección del equipo.** El líder del proyecto la ejerce con tres instancias:
 
 - Una coordinación diaria breve, asíncrona en GitHub.
-- Una reunión semanal los viernes, en la que se revisan las horas frente al PERT, los *pull requests* pendientes y los riesgos.
+- Una reunión semanal los viernes, en la que se revisan las horas frente al PERT, los *pull requests* pendientes, los riesgos y los KPI de los procesos críticos en ejecución ([[E2-03b-KPI-Definicion-Arquitectura]], [[E2-03c-KPI-Implementacion]] y [[E2-03d-KPI-Definicion-Requisitos]]).
 - Los puntos de control con el Contratante.
 
 **Ambiente de trabajo.** Todo el trabajo y su discusión quedan en GitHub (Issues, *pull requests* y wiki). Así la información fluye sin intermediarios y queda trazable.
@@ -639,12 +640,12 @@ El plan completo está en [[05a-Intro-Gestion-Riesgos]] y en el Registro de Ries
 | Factor | Riesgo del registro |
 |---|---|
 | Relación con el adquirente | RSG-13 |
-| Tecnología | RSG-04 y RSG-05 |
+| Tecnología | RSG-04, RSG-05, RSG-09 y RSG-10 |
 | Tamaño y complejidad | RSG-07 |
 | Entorno destino | RSG-15 y RSG-16 |
 | Personal | RSG-14 |
 | Aceptación del producto | RSG-06 y RSG-11 |
-| Contractuales y legales | RSG-03 |
+| Contractuales y legales | RSG-01 y RSG-03 |
 | Dominio | RSG-02, RSG-08 y RSG-12, que no son obvios en una plataforma web genérica |
 
 ### 8.4 Gestión de la configuración
@@ -747,7 +748,7 @@ Los KPI de proceso se revisan en la reunión semanal (8.1), y las medidas de pro
 
 | Elemento (§5.8.9) | Plan |
 |---|---|
-| Alcance | Verificación: cada RF frente a sus criterios de aceptación y cada RNF frente a su umbral, más regresión de las versiones anteriores ([ACT-09], [ACT-15], [ACT-19] y pruebas finales en [ACT-21]). Validación: tareas reales con adoptantes y refugios y medición del SUS en cada incremento ([ACT-10], [ACT-16], [ACT-20]) y al cierre |
+| Alcance | Verificación: cada RF frente a sus criterios de aceptación y cada RNF frente a su umbral, más regresión de las versiones anteriores ([ACT-09], [ACT-15], [ACT-19] y pruebas finales en [ACT-21]). Validación: tareas reales con adoptantes y refugios y medición del SUS en cada incremento ([ACT-10], [ACT-16], [ACT-20]) y al cierre.  Las medidas de calidad del producto y de calidad en uso del plan de medición (8.7) se recogen en esas mismas verificaciones y validaciones. |
 | Técnicas | Verificación: trazabilidad, revisiones de hito, revisiones de pares y pruebas (funcionales, de regresión, de carga, de vulnerabilidad, de compatibilidad y de accesibilidad). Validación: pruebas con usuarios, demostración, análisis e inspección (4.5) |
 | Herramientas automatizadas | Integración continua con pruebas unitarias y de regresión; herramienta de carga basada en Python, coherente con la tecnología del proyecto; analizador automático de accesibilidad, complementado con revisión manual. La elección final de cada herramienta se registra en la sección 4.4 |
 | Responsables e independencia | El analista de pruebas planifica y ejecuta la verificación y la validación, separado de quienes desarrollan (4.6.2). Los desarrolladores solo escriben las pruebas unitarias |
