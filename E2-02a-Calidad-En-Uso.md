@@ -28,5 +28,3 @@ La selección de Eficiencia de desempeño, Usabilidad, Fiabilidad y Seguridad re
 Las características no seleccionadas no se consideran irrelevantes ni se eliminan de los requisitos del proyecto. Su exclusión representa una priorización del plan de medición, manteniendo los compromisos establecidos en la Entrega 1.
  
 Cada característica seleccionada tiene su caracterización específica del dominio en el issue `[CAR-XX]` indicado en la tabla, y sus medidas de calidad basadas en la ISO/IEC 25023:2016 (objetivo GQM, métrica operativa y umbral justificado) como sub-issues `[MED-XX]`, visibles en la vista **Plan de Medición** del Project.
- 
-Claude ha terminado la respuesta
