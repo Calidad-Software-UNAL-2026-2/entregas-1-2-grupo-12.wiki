@@ -32,4 +32,3 @@ El equipo selecciona seis prácticas: tres técnicas y tres de gestión. Todas e
 | 6.4.3 Requisitos | KPI-3 Volatilidad de la línea base | PR-4 |
 | 6.4.3 Requisitos | KPI-4 Retraso proyectado de ACT-01 | PR-5 |
 
-> **Recuerde:** el PDCA (Paso 4) es la mejora formal y se activa cuando un indicador se desvía. Estas prácticas son hábitos que mejoran el proceso en pasos pequeños y constantes, y hacen más efectivos los ciclos formales.
