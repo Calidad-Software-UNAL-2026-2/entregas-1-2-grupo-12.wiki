@@ -9,6 +9,7 @@
 | 1.0 | 20 de noviembre de 2026 | Documento completo | Primera versión, presentada en la Entrega 1. Consolida los Pasos 1 a 7 con la estructura de la ISO/IEC/IEEE 16326:2009 y declara las brechas. |
 | 1.1 | 25 de noviembre de 2026 | 1.1.1 (necesidades N-1 a N-6), 6.2 y Anexo A (label `solicitud-cambio`), 6.3 (cita de la norma) | Revisión cruzada de un integrante distinto del autor: las necesidades se alinearon con [[02c-Necesidades-Negocio]], se registró que el label de cambios ya existe y se corrigió la referencia a la ISO/IEC/IEEE 16326. |
 | 2.0 | 9 de diciembre de 2026 | Portada, 4.2, 5.1.1, 6.3, 6.5, 8.7, Anexo A y Anexo B | Entrega 2. El plan incorpora el plan de calidad: medidas de calidad del producto y en uso, KPI de los procesos críticos, el ciclo PDCA y las prácticas de mejora continua. El plan de medición cierra la brecha de 8.7. El PDCA sobre el retraso de ACT-07 cambió el plan de estimación (5.1.1) y el control del cronograma (6.3). |
+| 2.1 | 10 de diciembre de 2026 | 1.1.4, 8.1, 8.3, 8.9 y página de firmas | Revisión cruzada de un integrante distinto del redactor sobre las secciones 1 a 9 y los anexos: se aclaró el redondeo de las horas del costo laboral, se alinearon 8.1 y 8.9 con 8.7, se completó la lista de factores de riesgo de 8.3 y se registró la revisión. |
 
 El contrato ([[08b-Contrato]]) no cambia en la versión 2.0. El detalle de cada cambio, con autor y fecha, está en el historial de la propia wiki (pestaña *History*), que permite comparar esta versión con la de la Entrega 1 (sección 1.2).
 
@@ -38,12 +39,10 @@ El contrato ([[08b-Contrato]]) no cambia en la versión 2.0. El detalle de cada 
 
 | Integrante (usuario de GitHub) | Secciones que revisa | Fecha |
 |---|---|---|
-| jgomezgr | 1, 2 y 3 | |
-| JLopezSep | 4 y 5 | |
-| Yiduar-DV | 6, 7 y anexos A y B | |
-| angomezz | 8 y 9 | 10 de diciembre de 2026 |
+| JLopezSep | 1.1.1 (N-1 a N-6), 6.2, 6.3 y Anexo A | 25 de noviembre de 2026 |
+| angomezz | 1 a 9 y anexos A y B (revisión completa) | 10 de diciembre de 2026 |
 
-El redactor y consolidador del PMP es dagonzr; por eso no figura como revisor.
+El redactor y consolidador del PMP es dagonzr; por eso no figura como revisor. Si otro integrante revisa más adelante, agrega su fila.
 
 ## Prefacio
 
@@ -162,7 +161,7 @@ Las fechas son el fin esperado (PERT) del hito correspondiente. Los entregables 
 
 | Concepto | Valor (COP) |
 |---|---:|
-| Costo laboral (4.620 h × 70.000) | 323.381.520 |
+| Costo laboral (4.619,7 h, redondeadas a 4.620 h, × 70.000) | 323.381.520 |
 | Costos no laborales (nube, servicios externos, incentivos de validación, asesoría legal) | 18.300.000 |
 | **Línea base de costos** | **341.681.520** |
 | Reserva de contingencia (VME de los siete riesgos altos) | 42.512.000 |
@@ -823,7 +822,6 @@ Los KPI de proceso se revisan en la reunión semanal (8.1), y las medidas de pro
 
 1. Realizar la sesión de Planning Poker y registrar su resultado en 06a.
 2. Asignar los roles de 4.6.2 a los integrantes del grupo en [[Home]].
-3. Completar la revisión cruzada de la página de firmas.
 
 Las demás brechas (capacitación formal, plan de comunicaciones completo, SQAP y plan de pruebas detallado) son propias de un proyecto académico en fase de propuesta. El plan las reconoce y define cuándo se cierran.
 
