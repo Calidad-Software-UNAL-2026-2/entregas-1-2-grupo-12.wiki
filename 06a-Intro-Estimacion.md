@@ -154,7 +154,6 @@ El detalle completo está en la hoja de cálculo adjunta, que calcula todos los 
 
 | Técnica | Resultado | Observaciones |
 |---|---|---|
-
 | FPA | 350 PF ajustados (UFP 307 × VAF 1,14) → 4.200 h técnicas + 420 h de gestión = **4.620 h** (25,4 meses-persona) | 49 procesos elementales (31 EI, 5 EO, 13 EQ) y 14 archivos lógicos (12 ILF, 2 EIF). Productividad de 12 h/PF (sesión 6: sistema empresarial mediano, 10–15 h/PF). Reparto: incremento 1, 46 %; incremento 2, 38 %; incremento 3, 16 %. Utiliza el 76 % de la capacidad del equipo: 6.098 h, con seis personas, 121 días hábiles y 42 h por semana. |
 | Cronograma (PERT + CPM) | 114,5 días hábiles esperados (σ = 4,3) → fin esperado el 22 de julio de 2027 | 24 actividades, 17 en la ruta crítica. Reserva de 6,5 días hábiles frente a los 121 disponibles; probabilidad de cumplir el plazo ≈ 93 %. Detalle en las pestañas `Crono_*` de la hoja y en la vista Roadmap. |
 | Planning Poker | Pendiente de la sesión del equipo | Historias de referencia: RF-07 = 2 puntos y RF-18 = 5 puntos. La duración resultante se compara con la del FPA en la hoja (pestaña PP_Resultado). |
