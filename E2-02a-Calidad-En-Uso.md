@@ -36,7 +36,7 @@ De las cinco características definidas por ISO/IEC 25010:2011 se seleccionan tr
 | **Efectividad** | Sí | Es fundamental comprobar que los adoptantes logren buscar mascotas y contactar refugios correctamente y sin asistencia. Se relaciona directamente con RNF-08 y las funcionalidades RF-18, RF-19 y RF-25. |
 | **Eficiencia** | Sí | Los refugios deben gestionar sus publicaciones sin invertir tiempo excesivo. Medir el tiempo necesario para publicar una mascota permite identificar dificultades en el flujo de registro, carga de fotografías y validación de formularios. |
 | **Satisfacción** | Sí | La aceptación de la plataforma depende de la experiencia percibida por adoptantes y refugios. RNF-07 exige explícitamente una puntuación SUS promedio de al menos 80 puntos. |
-| **Ausencia de riesgo** | No, en este plan | Los riesgos de privacidad, acceso indebido y tratamiento de información personal son importantes, especialmente en las solicitudes de adopción. Sin embargo, la medición priorizada se concentra en las tareas y la satisfacción. Los riesgos identificados se abordarán mediante Seguridad del producto (CAR-04), RNF-09, RNF-11, RNF-12, RNF-16 y el registro de riesgos de la Entrega 1. Esta exclusión no significa que los riesgos sean inexistentes ni que ya estén controlados. |
+| **Ausencia de riesgo** | No, en este plan | Los riesgos de privacidad, acceso indebido y tratamiento de información personal son importantes, especialmente en las solicitudes de adopción. Sin embargo, la medición priorizada se concentra en las tareas y la satisfacción. Los riesgos identificados se abordarán mediante Seguridad del producto (#112 `[CAR-04]`), RNF-09, RNF-11, RNF-12, RNF-16 y el registro de riesgos de la Entrega 1. Esta exclusión no significa que los riesgos sean inexistentes ni que ya estén controlados. |
 | **Cobertura del contexto** | No, en este plan | Inicialmente se evaluarán contextos representativos de los usuarios principales de la plataforma web. La compatibilidad con navegadores, adaptación a dispositivos y accesibilidad están previstas en los RNF-14 y RNF-06. Una evaluación formal de cobertura de contextos puede incorporarse en fases posteriores, cuando se disponga de más escenarios y resultados de uso. |
 
 La selección permite cubrir el éxito de las tareas, el esfuerzo temporal de los usuarios y su percepción general. Las características excluidas se mantienen como necesidades relevantes del proyecto, aunque no cuentan con medidas específicas de calidad en uso en esta entrega.
@@ -92,9 +92,9 @@ La medición se realizará con participantes representativos que no hayan utiliz
 
 **Características de calidad del producto que influyen**
 
-- **Usabilidad (CAR-02):** capacidad de aprendizaje e interfaz autoexplicativa, relacionada con MED-03.
-- **Eficiencia de desempeño (CAR-01):** comportamiento temporal de las búsquedas, relacionado con MED-01.
-- **Seguridad (CAR-04):** control de acceso y protección de las comunicaciones necesarias para contactar al refugio.
+- **Usabilidad (#110 `[CAR-02]`):** capacidad de aprendizaje e interfaz autoexplicativa, relacionada con MED-03 (#115).
+- **Eficiencia de desempeño (#109 `[CAR-01]`):** comportamiento temporal de las búsquedas, relacionado con MED-01 (#113).
+- **Seguridad (#112 `[CAR-04]`):** control de acceso y protección de las comunicaciones necesarias para contactar al refugio.
 
 Una interfaz técnicamente usable y rápida favorece el éxito de las tareas, pero su cumplimiento debe confirmarse observando a los usuarios.
 
@@ -142,9 +142,9 @@ Este valor **no procede de un RNF ni está fijado por ISO/IEC 25022**. Deberá c
 
 **Características de calidad del producto que influyen**
 
-- **Usabilidad (CAR-02):** claridad de formularios y facilidad de operación.
-- **Eficiencia de desempeño (CAR-01):** velocidad de respuesta y procesamiento de imágenes.
-- **Fiabilidad (CAR-03):** continuidad del servicio durante la carga y publicación de datos.
+- **Usabilidad (#110 `[CAR-02]`):** claridad de formularios, facilidad de operación y protección contra errores de usuario, relacionada con MED-10 (#122).
+- **Eficiencia de desempeño (#109 `[CAR-01]`):** velocidad de respuesta y procesamiento de imágenes.
+- **Fiabilidad (#111 `[CAR-03]`):** continuidad del servicio durante la carga y publicación de datos.
 
 Un tiempo bajo solo será favorable cuando la publicación haya sido completada correctamente.
 
@@ -207,10 +207,10 @@ Este valor es un requisito previamente definido por el equipo a partir del enunc
 
 **Características de calidad del producto que influyen**
 
-- **Usabilidad (CAR-02):** facilidad de aprendizaje, operabilidad y accesibilidad.
-- **Eficiencia de desempeño (CAR-01):** fluidez de navegación y tiempos de respuesta.
-- **Fiabilidad (CAR-03):** disponibilidad y recuperación ante fallos.
-- **Seguridad (CAR-04):** protección de información personal y control de acceso.
+- **Usabilidad (#110 `[CAR-02]`):** facilidad de aprendizaje, operabilidad y accesibilidad.
+- **Eficiencia de desempeño (#109 `[CAR-01]`):** fluidez de navegación y tiempos de respuesta.
+- **Fiabilidad (#111 `[CAR-03]`):** disponibilidad y recuperación ante fallos.
+- **Seguridad (#112 `[CAR-04]`):** protección de información personal y control de acceso.
 
 La satisfacción depende de la experiencia completa de los usuarios. Cumplir individualmente las medidas técnicas del producto no garantiza que el SUS alcance el valor establecido.
 
@@ -218,9 +218,9 @@ La satisfacción depende de la experiencia completa de los usuarios. Cumplir ind
 
 | Característica | Medida ISO/IEC 25022:2016 | Escenario | Umbral de aceptación | Requisito de origen | Calidad del producto relacionada |
 |---|---|---|---|---|---|
-| Efectividad | Ef-1-G — Tasks completed | ESC-01 y ESC-02 | Al menos 90 % de tareas completadas sin ayuda en cada escenario | RNF-08 (#60) | CAR-02, CAR-01, CAR-04 |
-| Eficiencia | Ey-1-G — Task time | ESC-03 | Mediana ≤ 6 min, umbral propuesto por el equipo | Necesidad implícita de eficiencia operativa; RF-13 y RF-16 | CAR-02, CAR-01, CAR-03 |
-| Satisfacción | SUs-1-G — Overall satisfaction | ESC-01, ESC-02 y ESC-03 | Promedio SUS ≥ 80, mínimo 8 participantes | RNF-07 (#59) | CAR-01, CAR-02, CAR-03, CAR-04 |
+| Efectividad | Ef-1-G — Tasks completed | ESC-01 y ESC-02 | Al menos 90 % de tareas completadas sin ayuda en cada escenario | RNF-08 (#60) | #110, #109, #112 |
+| Eficiencia | Ey-1-G — Task time | ESC-03 | Mediana ≤ 6 min, umbral propuesto por el equipo | Necesidad implícita de eficiencia operativa; RF-13 y RF-16 | #110, #109, #111 |
+| Satisfacción | SUs-1-G — Overall satisfaction | ESC-01, ESC-02 y ESC-03 | Promedio SUS ≥ 80, mínimo 8 participantes | RNF-07 (#59) | #109, #110, #111, #112 |
 
 Los valores anteriores son **criterios planificados**, no resultados obtenidos. El plan se aplicará cuando existan versiones funcionales de PetAdopt que permitan realizar las tareas definidas.
 
@@ -247,5 +247,5 @@ Los hallazgos de calidad en uso permitirán identificar mejoras en las caracter�
 - ISO/IEC 25010:2011. *Systems and software quality models*.
 - ISO/IEC 25022:2016. *Measurement of quality in use*, apartados 8.2, 8.3 y 8.4.
 - PetAdopt, Entrega 1. Requisitos funcionales y no funcionales publicados en los Issues del repositorio.
-- PetAdopt, Entrega 2, Paso 1. `E2-01a-Seleccion-Caracteristicas` y CAR-01 a CAR-04.
+- PetAdopt, Entrega 2, Paso 1. `E2-01a-Seleccion-Caracteristicas` y CAR-01 a CAR-04 (#109 a #112).
 - Brooke, J. (1996). *SUS: A Quick and Dirty Usability Scale*.
