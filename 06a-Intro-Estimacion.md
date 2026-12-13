@@ -148,7 +148,7 @@ El equipo institucionalizó la planificación como un proceso administrado (**GG
 
 El detalle completo está en la hoja de cálculo adjunta, que calcula todos los resultados con fórmulas a partir de sus supuestos:
 
-📎 [PetAdopt-Estimacion-Esfuerzos.xlsx](https://github.com/user-attachments/files/35183299/PetAdopt-Estimacion-Esfuerzos.xlsx)
+[PetAdopt-Estimacion-Esfuerzos.xlsx](https://github.com/user-attachments/files/36289543/PetAdopt-Estimacion-Esfuerzos.xlsx)
 
 ### Resumen de resultados
 
