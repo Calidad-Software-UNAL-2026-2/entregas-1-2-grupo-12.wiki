@@ -148,7 +148,8 @@ El equipo institucionalizó la planificación como un proceso administrado (**GG
 
 El detalle completo está en la hoja de cálculo adjunta, que calcula todos los resultados con fórmulas a partir de sus supuestos:
 
-[PetAdopt-Estimacion-Esfuerzos-PP-simulado.xlsx](https://github.com/user-attachments/files/36304070/PetAdopt-Estimacion-Esfuerzos-PP-simulado.xlsx)
+[PetAdopt-Estimacion-Esfuerzos.xlsx](https://github.com/user-attachments/files/36345953/PetAdopt-Estimacion-Esfuerzos.xlsx)
+
 
 ### Resumen de resultados
 
@@ -156,7 +157,7 @@ El detalle completo está en la hoja de cálculo adjunta, que calcula todos los 
 |---|---|---|
 | FPA | 350 PF ajustados (UFP 307 × VAF 1,14) → 4.200 h técnicas + 420 h de gestión = **4.620 h** (25,4 meses-persona) | 49 procesos elementales (31 EI, 5 EO, 13 EQ) y 14 archivos lógicos (12 ILF, 2 EIF). Productividad de 12 h/PF (sesión 6: sistema empresarial mediano, 10–15 h/PF). Reparto: incremento 1, 46 %; incremento 2, 38 %; incremento 3, 16 %. Utiliza el 76 % de la capacidad del equipo: 6.098 h, con seis personas, 121 días hábiles y 42 h por semana. |
 | Cronograma (PERT + CPM) | 114,5 días hábiles esperados (σ = 4,3) → fin esperado el 22 de julio de 2027 | 24 actividades, 17 en la ruta crítica. Reserva de 6,5 días hábiles frente a los 121 disponibles; probabilidad de cumplir el plazo ≈ 93 %. Detalle en las pestañas `Crono_*` de la hoja y en la vista Roadmap. |
-| Planning Poker | 169 puntos de historia (incremento 1: 79; incremento 2: 62; incremento 3: 28), que reparten el tamaño casi igual que el FPA: la diferencia por incremento es de 3 puntos porcentuales o menos. Los puntos cubren solo las 40 historias, es decir, el trabajo de los incrementos, que en el cronograma ocupa 82,7 días hábiles (16,5 semanas, de ACT-05 a ACT-20). Con sprints de 2 semanas caben 8,3 sprints, así que el cronograma exige una **velocidad de unos 20 puntos por sprint** (4 por desarrollador; 21,9 en el incremento 1, 18,3 en el 2 y 21,8 en el 3) | **Sesión simulada** para ilustrar el método: la Ronda 1 del integrante 1 es la registrada en la hoja; las cartas de los demás integrantes, la Ronda 2 (en 20 historias con dispersión alta) y los consensos son simulados. Historias de referencia: RF-07 = 2 puntos y RF-18 = 5 puntos. La estimación vigente del proyecto es la del FPA. Los puntos no se convierten en horas: la velocidad real se mide en los dos primeros sprints del incremento 1 y se compara con los 20 puntos requeridos; si es menor, se reestima el cronograma, como alerta temprana de RSG-07 y del KPI-1 de [[E2-03c-KPI-Implementacion]]. Detalle en las pestañas `PP_Sesion` y `PP_Resultado`. |
+| Planning Poker | 169 puntos de historia (incremento 1: 79; incremento 2: 62; incremento 3: 28), que reparten el tamaño casi igual que el FPA: la diferencia por incremento es de 3 puntos porcentuales o menos. Los puntos cubren solo las 40 historias, es decir, el trabajo de los incrementos, que en el cronograma ocupa 82,7 días hábiles (16,5 semanas, de ACT-05 a ACT-20). Con sprints de 2 semanas caben 8,3 sprints, así que el cronograma exige una **velocidad de unos 20 puntos por sprint** (4 por desarrollador; 21,9 en el incremento 1, 18,3 en el 2 y 21,8 en el 3) | **Sesión parcialmente simulada:** la Ronda 1 del integrante 1 es la registrada en la hoja y la del integrante 2 (JLopezSep) es su estimación individual del 14 de diciembre, que suma 168 puntos frente a los 169 del consenso; las cartas de los integrantes 3 a 5, la Ronda 2 (en 16 historias; en otras 3 queda pendiente) y los consensos son simulados.y los consensos son simulados. Historias de referencia: RF-07 = 2 puntos y RF-18 = 5 puntos. La estimación vigente del proyecto es la del FPA. Los puntos no se convierten en horas: la velocidad real se mide en los dos primeros sprints del incremento 1 y se compara con los 20 puntos requeridos; si es menor, se reestima el cronograma, como alerta temprana de RSG-07 y del KPI-1 de [[E2-03c-KPI-Implementacion]]. Detalle en las pestañas `PP_Sesion` y `PP_Resultado`. |
 
 ### Cómo leer el resultado del Planning Poker
 
@@ -178,7 +179,7 @@ Los puntos de historia no se convierten en horas (material de clase de Planning 
 
 **Cómo se usa en el proyecto:** al cerrar los dos primeros sprints del incremento 1 se compara la velocidad observada con 20 puntos por sprint. Si es menor, se reestima el cronograma antes de que el retraso llegue a la ruta crítica. Es una alerta temprana de RSG-07 y del KPI-1 de [[E2-03c-KPI-Implementacion]].
 
-*Sesión simulada:* las cartas de los integrantes 2 a 5 y los consensos son simulados (ver la observación de la tabla). La estimación vigente es la del FPA.
+*Sesión parcialmente simulada:* la Ronda 1 tiene las cartas reales de los integrantes 1 y 2; las de los integrantes 3 a 5, la Ronda 2 y los consensos son simulados (ver la observación de la tabla). La estimación vigente es la del FPA.
 
 ---
 
