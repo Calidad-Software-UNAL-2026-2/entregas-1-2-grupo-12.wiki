@@ -14,6 +14,7 @@
 | 2.3 | 13 de diciembre de 2026 | Página de firmas | El líder del proyecto aprueba el plan y se registra la aprobación del Contratante con la adjudicación del contrato. La firma del líder técnico queda a su nombre, pendiente de su aprobación. |
 | 2.4 | 13 de diciembre de 2026 | 5.1.1, 8.7 y Anexo A | Se corrige la comparación del Planning Poker con el cronograma: los 169 puntos cubren solo los incrementos (16,5 semanas), así que se reporta la velocidad que exige el cronograma, unos 20 puntos por sprint, en lugar de una velocidad supuesta. En 8.7 se actualiza el número de medidas de producto a 11: se agrega MED-11 para RNF-01 y se cuentan MED-09 y MED-10, de necesidades implícitas. |
 | 2.5 | 14 de diciembre de 2026 | 4.4 y 8.6 | Se agregan a los métodos la medición de calidad (GQM, ISO/IEC 25022 y 25023, SUS), los KPI de proceso y el ciclo PDCA, y el aseguramiento de la calidad incorpora los umbrales de las medidas y el seguimiento de los KPI, producidos en la Entrega 2. |
+| 2.6 | 14 de diciembre de 2026 | 8.9, Anexo A y sección de revisión cruzada | Se agregan a 8.9 los casos de prueba de los tres escenarios de calidad en uso y de los RNF críticos, sin cambiar umbrales ni cifras. Revisión cruzada de la Entrega 2 por un integrante distinto del redactor: se verificó la coherencia entre los KPI de E2-03b, E2-03c y E2-03d, el ciclo PDCA de ACT-07 (E2-04a) y las prácticas de E2-05a. |
 
 El contrato ([[08b-Contrato]]) no cambia en la versión 2.0. El detalle de cada cambio, con autor y fecha, está en el historial de la propia wiki (pestaña *History*), que permite comparar esta versión con la de la Entrega 1 (sección 1.2).
 
@@ -837,7 +838,7 @@ Los KPI de proceso se revisan en la reunión semanal (8.1), y las medidas de pro
 | 8.6 Aseguramiento de la calidad (§5.8.6) | Parcial: no hay SQAP aparte | 03a, 07d |
 | 8.7 Medición (§5.8.7) | Cubierta desde la versión 2.0: modelo GQM con ISO/IEC 25023, 25022 y KPI de proceso; no se adopta la 15939 | Issues RNF, 06b, E2-01a a E2-03d |
 | 8.8 Revisiones y auditorías (§5.8.8) | Cubierta | 04c, 07c, 07d, 07e |
-| 8.9 Verificación y validación (§5.8.9) | Parcial: falta el plan de pruebas detallado | 03a, 04c |
+| 8.9 Verificación y validación (§5.8.9) | Parcial: casos de prueba de los escenarios y los RNF críticos (versión 2.6); el resto se elabora en cada incremento | 03a, 04c, E2-02a |
 | 9 Planes adicionales (§5.9) | Parcial | Ver la sección 9 |
 | Anexos e índice (§5.10) | Anexos incluidos; índice omitido (opcional) | — |
 
