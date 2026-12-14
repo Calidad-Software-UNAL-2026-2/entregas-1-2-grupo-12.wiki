@@ -12,6 +12,7 @@
 | 2.1 | 10 de diciembre de 2026 | 1.1.4, 8.1, 8.3, 8.9 y página de firmas | Revisión cruzada de un integrante distinto del redactor sobre las secciones 1 a 9 y los anexos: se aclaró el redondeo de las horas del costo laboral, se alinearon 8.1 y 8.9 con 8.7, se completó la lista de factores de riesgo de 8.3 y se registró la revisión. |
 | 2.2 | 13 de diciembre de 2026 | 5.1.1 y Anexo A | Se registra el resultado del Planning Poker, realizado de forma simulada para ilustrar el método, y su comparación con el FPA. La brecha de 5.1.1 pasa de pendiente a parcial, porque falta la sesión real del equipo. |
 | 2.3 | 13 de diciembre de 2026 | Página de firmas | El líder del proyecto aprueba el plan y se registra la aprobación del Contratante con la adjudicación del contrato. La firma del líder técnico queda a su nombre, pendiente de su aprobación. |
+| 2.4 | 13 de diciembre de 2026 | 5.1.1, 8.7 y Anexo A | Se corrige la comparación del Planning Poker con el cronograma: los 169 puntos cubren solo los incrementos (16,5 semanas), así que se reporta la velocidad que exige el cronograma, unos 20 puntos por sprint, en lugar de una velocidad supuesta. En 8.7 se actualiza el número de medidas de producto a 11: se agrega MED-11 para RNF-01 y se cuentan MED-09 y MED-10, de necesidades implícitas. |
 
 El contrato ([[08b-Contrato]]) no cambia en la versión 2.0. El detalle de cada cambio, con autor y fecha, está en el historial de la propia wiki (pestaña *History*), que permite comparar esta versión con la de la Entrega 1 (sección 1.2).
 
@@ -393,7 +394,7 @@ R = responsable de ejecutar, A = aprueba, C = consultado, I = informado.
 | Reestimación | En cada punto de control, con las horas reales consumidas (valor ganado) y con el tamaño de los cambios aprobados medido en PF |
 | Ajuste por dificultad técnica (versión 2.0) | El FPA mide el tamaño funcional, no la dificultad técnica. Para las funciones que usan un componente técnico que el equipo no ha usado en el proyecto, la estimación se complementa con una estimación de tres valores hecha después de una prueba técnica de máximo un día. Es el cambio que se estandarizó en el ciclo PDCA ([[E2-04a-Ciclo-PDCA]]) y la práctica PR-1 de [[E2-05a-Practicas-Mejora-Continua]] |
 
-**Brecha parcial (versión 2.2).** La sesión de Planning Poker se realizó de forma simulada para ilustrar el método: 169 puntos de historia que, con una velocidad supuesta de 15 puntos por sprint, dan 22,5 semanas de construcción frente a 22,9 semanas del cronograma basado en FPA ([[06a-Intro-Estimacion]]). Como las cartas no provienen de una votación real del equipo, la estimación vigente sigue siendo la del FPA; la segunda técnica se aplicará con el equipo y se calibrará la velocidad con el primer sprint real.
+**Brecha parcial (versiones 2.2 y 2.4).** La sesión de Planning Poker se realizó de forma simulada para ilustrar el método. Dio 169 puntos de historia, repartidos entre los incrementos casi igual que los puntos de función. Esos puntos cubren solo el trabajo de los incrementos, que el cronograma programa en 16,5 semanas (ACT-05 a ACT-20); por eso no se usa una velocidad supuesta, sino la que exige el cronograma: unos 20 puntos por sprint de 2 semanas ([[06a-Intro-Estimacion]]). Como las cartas no provienen de una votación real del equipo, la estimación vigente sigue siendo la del FPA; la segunda técnica se aplicará con el equipo, y la velocidad observada en los dos primeros sprints se comparará con la requerida.
 
 #### 5.1.2 Plan de personal
 
@@ -725,7 +726,7 @@ El responsable es el líder técnico (4.6.3).
 
 | Nivel | Norma o modelo | Contenido | Dónde está |
 |---|---|---|---|
-| Calidad del producto | ISO/IEC 25010 y 25023 | 4 características (eficiencia de desempeño, usabilidad, fiabilidad y seguridad) y 8 medidas, cada una con su código de la 25023 | [[E2-01a-Seleccion-Caracteristicas]], issues `[CAR-XX]` y `[MED-XX]`, vista "Plan de Medición" del Project |
+| Calidad del producto | ISO/IEC 25010 y 25023 | 4 características (eficiencia de desempeño, usabilidad, fiabilidad y seguridad) y 11 medidas (dos de ellas por necesidades implícitas), cada una con su código de la 25023 | [[E2-01a-Seleccion-Caracteristicas]], issues `[CAR-XX]` y `[MED-XX]`, vista "Plan de Medición" del Project |
 | Calidad en uso | ISO/IEC 25010 y 25022 | Escenarios de uso y medidas de calidad en uso por característica | [[E2-02a-Calidad-En-Uso]] |
 | Calidad del proceso | GQM | 12 KPI de los tres procesos críticos, con meta y umbral de alerta | [[E2-03b-KPI-Definicion-Arquitectura]], [[E2-03c-KPI-Implementacion]] y [[E2-03d-KPI-Definicion-Requisitos]] |
 
@@ -822,7 +823,7 @@ Los KPI de proceso se revisan en la reunión semanal (8.1), y las medidas de pro
 
 **Brechas que el equipo debe cerrar antes de la sustentación:**
 
-1. Realizar la sesión real de Planning Poker con el equipo (la registrada en 06a es simulada) y calibrar la velocidad con el primer sprint.
+1. Realizar la sesión real de Planning Poker con el equipo (la registrada en 06a es simulada) y comparar la velocidad de los dos primeros sprints con los 20 puntos por sprint que exige el cronograma.
 2. Asignar los roles de 4.6.2 a los integrantes del grupo en [[Home]].
 
 Las demás brechas (capacitación formal, plan de comunicaciones completo, SQAP y plan de pruebas detallado) son propias de un proyecto académico en fase de propuesta. El plan las reconoce y define cuándo se cierran.
