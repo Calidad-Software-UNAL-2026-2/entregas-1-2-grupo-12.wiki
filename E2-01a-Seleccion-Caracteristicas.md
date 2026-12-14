@@ -28,3 +28,27 @@ La selección de Eficiencia de desempeño, Usabilidad, Fiabilidad y Seguridad re
 Las características no seleccionadas no se consideran irrelevantes ni se eliminan de los requisitos del proyecto. Su exclusión representa una priorización del plan de medición, manteniendo los compromisos establecidos en la Entrega 1.
  
 Cada característica seleccionada tiene su caracterización específica del dominio en el issue `[CAR-XX]` indicado en la tabla, y sus medidas de calidad basadas en la ISO/IEC 25023:2016 (objetivo GQM, métrica operativa y umbral justificado) como sub-issues `[MED-XX]`, visibles en la vista **Plan de Medición** del Project.
+
+### Trazabilidad de los RNF de la Entrega 1
+
+Cada RNF de la línea base llega a un control del plan de calidad: una medida de producto, una medida de calidad en uso o un KPI de proceso. Cuando un RNF no tiene medida de producto, la tabla dice por qué y dónde se controla.
+
+| RNF | Característica (ISO/IEC 25010:2011) | Cómo se controla en el plan de calidad |
+|---|---|---|
+| RNF-01 (#53) Carga < 3 s (p95) | Eficiencia de desempeño · comportamiento temporal | `[MED-11]` #123, PTb-4-G. También el KPI-2 de [[E2-03b-KPI-Definicion-Arquitectura]] |
+| RNF-02 (#54) Búsqueda ≤ 2 s | Eficiencia de desempeño · comportamiento temporal | `[MED-01]` #113 |
+| RNF-03 (#55) 1.000 usuarios simultáneos | Eficiencia de desempeño · capacidad | `[MED-02]` #114 |
+| RNF-04 (#56) Disponibilidad del 99 % | Fiabilidad · disponibilidad | `[MED-05]` #117 |
+| RNF-05 (#57) Escalabilidad | Eficiencia de desempeño · capacidad | KPI-2 de [[E2-03b-KPI-Definicion-Arquitectura]] (prueba de concepto antes de la línea base). Sin medida de producto: la ISO/IEC 25010:2011 no tiene una subcaracterística de escalabilidad, y la duplicación de instancias se prueba en la verificación |
+| RNF-06 (#58) WCAG 2.1 AA | Usabilidad · accesibilidad | `[MED-04]` #116 |
+| RNF-07 (#59) SUS ≥ 80 | Calidad en uso · satisfacción | SUs-1-G en [[E2-02a-Calidad-En-Uso]] |
+| RNF-08 (#60) Facilidad de aprendizaje | Usabilidad · capacidad de aprendizaje | `[MED-03]` #115 y Ef-1-G en [[E2-02a-Calidad-En-Uso]] |
+| RNF-09 (#61) Cifrado | Seguridad · confidencialidad | `[MED-08]` #120 |
+| RNF-10 (#62) Pruebas de vulnerabilidad | Seguridad | Es una actividad de verificación (6.4.9), no una propiedad del producto: la controla el KPI-4 de [[E2-03c-KPI-Implementacion]] |
+| RNF-11 (#63) Ley 1581 | Seguridad | `[MED-07]` #119 y `[MED-09]` #121 en el producto, y el KPI-4 de [[E2-03c-KPI-Implementacion]], que incluye la autorización del tratamiento de datos (RSG-03) |
+| RNF-12 (#64) Control por roles | Seguridad · confidencialidad | `[MED-07]` #119 |
+| RNF-13 (#65) Código estructurado y documentado | Mantenibilidad | KPI-3 de [[E2-03c-KPI-Implementacion]], en cada *pull request*. Mantenibilidad se excluye como característica medida porque RNF-13 se cumple mientras se construye el código, no en el producto terminado que recibe el cliente; por eso se controla en el proceso, donde se puede corregir a tiempo |
+| RNF-14 (#66) Navegadores y móviles | Portabilidad · adaptabilidad | ESC-01 de [[E2-02a-Calidad-En-Uso]] se mide en el celular y los flujos principales se verifican en los cuatro navegadores (6.4.9). Sin medida de producto: el riesgo del dominio está en la experiencia de uso, no en migrar el software |
+| RNF-15 (#67) Copias y recuperación | Fiabilidad · recuperabilidad | `[MED-06]` #118 |
+| RNF-16 (#45) Confidencialidad de las solicitudes (extensión del Paso 1) | Seguridad · confidencialidad y responsabilidad | `[MED-07]` #119 (acceso) y `[MED-09]` #121 (registro), y el KPI-4 de [[E2-03c-KPI-Implementacion]] |
+| RNF-17 (#68) Peso de las imágenes | Eficiencia de desempeño · utilización de recursos | Contribuye a RNF-01 y se comprueba con `[MED-11]` #123 y el KPI-2 de [[E2-03b-KPI-Definicion-Arquitectura]] |
