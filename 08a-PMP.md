@@ -45,8 +45,9 @@ El contrato ([[08b-Contrato]]) no cambia en la versión 2.0. El detalle de cada 
 |---|---|---|
 | JLopezSep | 1.1.1 (N-1 a N-6), 6.2, 6.3 y Anexo A | 25 de noviembre de 2026 |
 | angomezz | 1 a 9 y anexos A y B (revisión completa) | 10 de diciembre de 2026 |
+| angomezz | Entrega 2: E2-03b, E2-03c, E2-03d, E2-04a y E2-05a (KPI, PDCA y prácticas) | 14 de diciembre de 2026 |
 
-El redactor y consolidador del PMP es dagonzr; por eso no figura como revisor. Si otro integrante revisa más adelante, agrega su fila.
+El redactor y consolidador del PMP es dagonzr; por eso no figura como revisor.
 
 ## Prefacio
 
