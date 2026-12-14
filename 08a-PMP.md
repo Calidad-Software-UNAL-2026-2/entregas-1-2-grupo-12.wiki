@@ -10,6 +10,7 @@
 | 1.1 | 25 de noviembre de 2026 | 1.1.1 (necesidades N-1 a N-6), 6.2 y Anexo A (label `solicitud-cambio`), 6.3 (cita de la norma) | Revisión cruzada de un integrante distinto del autor: las necesidades se alinearon con [[02c-Necesidades-Negocio]], se registró que el label de cambios ya existe y se corrigió la referencia a la ISO/IEC/IEEE 16326. |
 | 2.0 | 9 de diciembre de 2026 | Portada, 4.2, 5.1.1, 6.3, 6.5, 8.7, Anexo A y Anexo B | Entrega 2. El plan incorpora el plan de calidad: medidas de calidad del producto y en uso, KPI de los procesos críticos, el ciclo PDCA y las prácticas de mejora continua. El plan de medición cierra la brecha de 8.7. El PDCA sobre el retraso de ACT-07 cambió el plan de estimación (5.1.1) y el control del cronograma (6.3). |
 | 2.1 | 10 de diciembre de 2026 | 1.1.4, 8.1, 8.3, 8.9 y página de firmas | Revisión cruzada de un integrante distinto del redactor sobre las secciones 1 a 9 y los anexos: se aclaró el redondeo de las horas del costo laboral, se alinearon 8.1 y 8.9 con 8.7, se completó la lista de factores de riesgo de 8.3 y se registró la revisión. |
+| 2.2 | 13 de diciembre de 2026 | 5.1.1 y Anexo A | Se registra el resultado del Planning Poker, realizado de forma simulada para ilustrar el método, y su comparación con el FPA. La brecha de 5.1.1 pasa de pendiente a parcial, porque falta la sesión real del equipo. |
 
 El contrato ([[08b-Contrato]]) no cambia en la versión 2.0. El detalle de cada cambio, con autor y fecha, está en el historial de la propia wiki (pestaña *History*), que permite comparar esta versión con la de la Entrega 1 (sección 1.2).
 
@@ -391,7 +392,7 @@ R = responsable de ejecutar, A = aprueba, C = consultado, I = informado.
 | Reestimación | En cada punto de control, con las horas reales consumidas (valor ganado) y con el tamaño de los cambios aprobados medido en PF |
 | Ajuste por dificultad técnica (versión 2.0) | El FPA mide el tamaño funcional, no la dificultad técnica. Para las funciones que usan un componente técnico que el equipo no ha usado en el proyecto, la estimación se complementa con una estimación de tres valores hecha después de una prueba técnica de máximo un día. Es el cambio que se estandarizó en el ciclo PDCA ([[E2-04a-Ciclo-PDCA]]) y la práctica PR-1 de [[E2-05a-Practicas-Mejora-Continua]] |
 
-**Brecha.** La sesión de Planning Poker está pendiente. Hasta realizarla, la estimación descansa en una sola técnica y no se puede contrastar. El resultado se registrará en [[06a-Intro-Estimacion]].
+**Brecha parcial (versión 2.2).** La sesión de Planning Poker se realizó de forma simulada para ilustrar el método: 169 puntos de historia que, con una velocidad supuesta de 15 puntos por sprint, dan 22,5 semanas de construcción frente a 22,9 semanas del cronograma basado en FPA ([[06a-Intro-Estimacion]]). Como las cartas no provienen de una votación real del equipo, la estimación vigente sigue siendo la del FPA; la segunda técnica se aplicará con el equipo y se calibrará la velocidad con el primer sprint real.
 
 #### 5.1.2 Plan de personal
 
@@ -791,7 +792,7 @@ Los KPI de proceso se revisan en la reunión semanal (8.1), y las medidas de pro
 | 4.4 Métodos, herramientas y técnicas (§5.4.4) | Cubierta | 06a, 07c, 07d, 07e |
 | 4.5 Aceptación del producto (§5.4.5) | Cubierta | 04c, Issues RNF |
 | 4.6 Organización (§5.4.6) | Parcial: roles propuestos, falta asignarlos a los integrantes | Este documento |
-| 5.1.1 Estimación (§5.5.1.1) | Parcial: Planning Poker pendiente | 06a |
+| 5.1.1 Estimación (§5.5.1.1) | Parcial: Planning Poker simulado (versión 2.2); falta la sesión real del equipo | 06a |
 | 5.1.2 Personal (§5.5.1.2) | Cubierta | 06a |
 | 5.1.3 Adquisición de recursos (§5.5.1.3) | Cubierta | 06b |
 | 5.1.4 Capacitación (§5.5.1.4) | Brecha parcial | 05a, 07c, 07d (GP 2.5) |
@@ -820,7 +821,7 @@ Los KPI de proceso se revisan en la reunión semanal (8.1), y las medidas de pro
 
 **Brechas que el equipo debe cerrar antes de la sustentación:**
 
-1. Realizar la sesión de Planning Poker y registrar su resultado en 06a.
+1. Realizar la sesión real de Planning Poker con el equipo (la registrada en 06a es simulada) y calibrar la velocidad con el primer sprint.
 2. Asignar los roles de 4.6.2 a los integrantes del grupo en [[Home]].
 
 Las demás brechas (capacitación formal, plan de comunicaciones completo, SQAP y plan de pruebas detallado) son propias de un proyecto académico en fase de propuesta. El plan las reconoce y define cuándo se cierran.
