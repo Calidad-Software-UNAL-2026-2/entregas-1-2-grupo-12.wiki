@@ -158,6 +158,28 @@ El detalle completo está en la hoja de cálculo adjunta, que calcula todos los 
 | Cronograma (PERT + CPM) | 114,5 días hábiles esperados (σ = 4,3) → fin esperado el 22 de julio de 2027 | 24 actividades, 17 en la ruta crítica. Reserva de 6,5 días hábiles frente a los 121 disponibles; probabilidad de cumplir el plazo ≈ 93 %. Detalle en las pestañas `Crono_*` de la hoja y en la vista Roadmap. |
 | Planning Poker | 169 puntos de historia (incremento 1: 79; incremento 2: 62; incremento 3: 28), que reparten el tamaño casi igual que el FPA: la diferencia por incremento es de 3 puntos porcentuales o menos. Los puntos cubren solo las 40 historias, es decir, el trabajo de los incrementos, que en el cronograma ocupa 82,7 días hábiles (16,5 semanas, de ACT-05 a ACT-20). Con sprints de 2 semanas caben 8,3 sprints, así que el cronograma exige una **velocidad de unos 20 puntos por sprint** (4 por desarrollador; 21,9 en el incremento 1, 18,3 en el 2 y 21,8 en el 3) | **Sesión simulada** para ilustrar el método: la Ronda 1 del integrante 1 es la registrada en la hoja; las cartas de los demás integrantes, la Ronda 2 (en 20 historias con dispersión alta) y los consensos son simulados. Historias de referencia: RF-07 = 2 puntos y RF-18 = 5 puntos. La estimación vigente del proyecto es la del FPA. Los puntos no se convierten en horas: la velocidad real se mide en los dos primeros sprints del incremento 1 y se compara con los 20 puntos requeridos; si es menor, se reestima el cronograma, como alerta temprana de RSG-07 y del KPI-1 de [[E2-03c-KPI-Implementacion]]. Detalle en las pestañas `PP_Sesion` y `PP_Resultado`. |
 
+### Cómo leer el resultado del Planning Poker
+
+El Planning Poker y el FPA miden el tamaño de forma independiente (puntos de historia relativos y puntos de función), y llegan a un reparto casi igual entre incrementos:
+
+| Incremento | Puntos de historia | % de los puntos | UFP (FPA) | % de los UFP | Diferencia |
+|---|---|---|---|---|---|
+| 1 · Publicar y buscar | 79 | 46,7 % | 134 | 44,7 % | +2,1 pp |
+| 2 · Adoptar | 62 | 36,7 % | 118 | 39,3 % | −2,6 pp |
+| 3 · Comunidad | 28 | 16,6 % | 48 | 16,0 % | +0,6 pp |
+| **Total** | **169** | | **300** | | |
+
+Los UFP por incremento suman 300 porque los 7 de MOD-00 se construyen en la base técnica, igual que en la hoja `Crono_Esfuerzo`.
+
+Los puntos de historia no se convierten en horas (material de clase de Planning Poker). La relación con el tiempo se da por la **velocidad**, que solo se conoce cuando el equipo termina sus primeros sprints. Por eso, en lugar de suponer una velocidad, la hoja `PP_Resultado` calcula la que exige el cronograma:
+
+- Los 169 puntos cubren las 40 historias, es decir, solo los incrementos, de ACT-05 a ACT-20: 82,7 días hábiles, o 16,5 semanas.
+- Con sprints de 2 semanas caben 8,3 sprints, así que la **velocidad requerida es de 20,4 puntos por sprint** (unos 4 por desarrollador). Por incremento es de 21,9, 18,3 y 21,8.
+
+**Cómo se usa en el proyecto:** al cerrar los dos primeros sprints del incremento 1 se compara la velocidad observada con 20 puntos por sprint. Si es menor, se reestima el cronograma antes de que el retraso llegue a la ruta crítica. Es una alerta temprana de RSG-07 y del KPI-1 de [[E2-03c-KPI-Implementacion]].
+
+*Sesión simulada:* las cartas de los integrantes 2 a 5 y los consensos son simulados (ver la observación de la tabla). La estimación vigente es la del FPA.
+
 ---
 
 > El cronograma (hitos, actividades, PERT, ruta crítica) se gestiona en
