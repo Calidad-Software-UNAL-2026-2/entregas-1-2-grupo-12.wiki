@@ -1,3 +1,5 @@
+
+[PetAdopt-Estimacion-Esfuerzos-PP-simulado.xlsx](https://github.com/user-attachments/files/36297508/PetAdopt-Estimacion-Esfuerzos-PP-simulado.xlsx)
 # Paso 6.1 — Introducción a Estimación, Cronograma y Presupuesto
 
 Redactar una breve introducción de cómo el equipo abordará la
