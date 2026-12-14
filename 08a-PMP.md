@@ -11,6 +11,7 @@
 | 2.0 | 9 de diciembre de 2026 | Portada, 4.2, 5.1.1, 6.3, 6.5, 8.7, Anexo A y Anexo B | Entrega 2. El plan incorpora el plan de calidad: medidas de calidad del producto y en uso, KPI de los procesos críticos, el ciclo PDCA y las prácticas de mejora continua. El plan de medición cierra la brecha de 8.7. El PDCA sobre el retraso de ACT-07 cambió el plan de estimación (5.1.1) y el control del cronograma (6.3). |
 | 2.1 | 10 de diciembre de 2026 | 1.1.4, 8.1, 8.3, 8.9 y página de firmas | Revisión cruzada de un integrante distinto del redactor sobre las secciones 1 a 9 y los anexos: se aclaró el redondeo de las horas del costo laboral, se alinearon 8.1 y 8.9 con 8.7, se completó la lista de factores de riesgo de 8.3 y se registró la revisión. |
 | 2.2 | 13 de diciembre de 2026 | 5.1.1 y Anexo A | Se registra el resultado del Planning Poker, realizado de forma simulada para ilustrar el método, y su comparación con el FPA. La brecha de 5.1.1 pasa de pendiente a parcial, porque falta la sesión real del equipo. |
+| 2.3 | 13 de diciembre de 2026 | Página de firmas | El líder del proyecto aprueba el plan y se registra la aprobación del Contratante con la adjudicación del contrato. La firma del líder técnico queda a su nombre, pendiente de su aprobación. |
 
 El contrato ([[08b-Contrato]]) no cambia en la versión 2.0. El detalle de cada cambio, con autor y fecha, está en el historial de la propia wiki (pestaña *History*), que permite comparar esta versión con la de la Entrega 1 (sección 1.2).
 
@@ -32,9 +33,9 @@ El contrato ([[08b-Contrato]]) no cambia en la versión 2.0. El detalle de cada 
 
 | Rol | Organización | Responsabilidad sobre el PMP | Firma |
 |---|---|---|---|
-| Líder del proyecto | Grupo 12 Consultores | Elabora y mantiene el plan | Pendiente |
-| Líder técnico | Grupo 12 Consultores | Revisa las secciones técnicas (4, 7, 8.4 y 8.9) | Pendiente |
-| Representante del Contratante | El Contratante | Aprueba el plan junto con el contrato ([[08b-Contrato]]) | Pendiente |
+| Líder del proyecto | Grupo 12 Consultores | Elabora y mantiene el plan | Aprobado por Dagores, 13 de diciembre de 2026 (versión 2.2) |
+| Líder técnico | Grupo 12 Consultores | Revisa las secciones técnicas (4, 7, 8.4 y 8.9) | Pendiente de la aprobación de jgomezgr |
+| Representante del Contratante | El Contratante | Aprueba el plan junto con el contrato ([[08b-Contrato]]) | Aprobado con la adjudicación del contrato |
 
 **Revisión cruzada del equipo.** La rúbrica exige que ningún artefacto sea de una sola persona. Cada integrante revisa una parte del plan que no redactó y deja su revisión como comentario o commit de verificación en la wiki:
 
