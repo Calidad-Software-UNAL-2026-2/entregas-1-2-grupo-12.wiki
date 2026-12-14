@@ -13,6 +13,7 @@
 | 2.2 | 13 de diciembre de 2026 | 5.1.1 y Anexo A | Se registra el resultado del Planning Poker, realizado de forma simulada para ilustrar el método, y su comparación con el FPA. La brecha de 5.1.1 pasa de pendiente a parcial, porque falta la sesión real del equipo. |
 | 2.3 | 13 de diciembre de 2026 | Página de firmas | El líder del proyecto aprueba el plan y se registra la aprobación del Contratante con la adjudicación del contrato. La firma del líder técnico queda a su nombre, pendiente de su aprobación. |
 | 2.4 | 13 de diciembre de 2026 | 5.1.1, 8.7 y Anexo A | Se corrige la comparación del Planning Poker con el cronograma: los 169 puntos cubren solo los incrementos (16,5 semanas), así que se reporta la velocidad que exige el cronograma, unos 20 puntos por sprint, en lugar de una velocidad supuesta. En 8.7 se actualiza el número de medidas de producto a 11: se agrega MED-11 para RNF-01 y se cuentan MED-09 y MED-10, de necesidades implícitas. |
+| 2.5 | 14 de diciembre de 2026 | 4.4 y 8.6 | Se agregan a los métodos la medición de calidad (GQM, ISO/IEC 25022 y 25023, SUS), los KPI de proceso y el ciclo PDCA, y el aseguramiento de la calidad incorpora los umbrales de las medidas y el seguimiento de los KPI, producidos en la Entrega 2. |
 
 El contrato ([[08b-Contrato]]) no cambia en la versión 2.0. El detalle de cada cambio, con autor y fecha, está en el historial de la propia wiki (pestaña *History*), que permite comparar esta versión con la de la Entrega 1 (sección 1.2).
 
@@ -309,6 +310,9 @@ El *tailoring* de los procesos de la norma está en 03a (selección), 05a, 06a y
 | Revisión | Revisión de pares en cada *pull request* | GitHub | 07d (VER SG 2) |
 | Verificación y validación | Pruebas funcionales, de regresión, de carga, de seguridad y de accesibilidad; validación con usuarios y SUS | Sección 8.9 | 8.9 |
 | Gestión | FPA, Planning Poker, PERT, CPM, EVM, matriz de probabilidad e impacto | Hoja de cálculo, Milestones y vista Roadmap | Pasos 5 y 6 |
+| Medición de la calidad | GQM con la plantilla de Basili; medidas de la ISO/IEC 25023 (producto) y de la ISO/IEC 25022 (calidad en uso); cuestionario SUS | Issues `[CAR-XX]` y `[MED-XX]`, vista "Plan de Medición", pruebas con usuarios | 8.7; [[E2-01a-Seleccion-Caracteristicas]], [[E2-02a-Calidad-En-Uso]] |
+| Control del proceso | KPI con meta y umbral de alerta para cada proceso crítico | Tablero semanal de KPI (PR-5) | 8.7; [[E2-03b-KPI-Definicion-Arquitectura]], [[E2-03c-KPI-Implementacion]], [[E2-03d-KPI-Definicion-Requisitos]] |
+| Mejora continua | Ciclo PDCA con diagrama de Ishikawa y 5 porqués; seis prácticas de mejora | Wiki (Ishikawa en Mermaid) | 4.2; [[E2-04a-Ciclo-PDCA]], [[E2-05a-Practicas-Mejora-Continua]] |
 
 La nueva versión de cualquier método o herramienta se registra en este cuadro como cambio del plan (sección 1.2).
 
@@ -703,8 +707,8 @@ El responsable es el líder técnico (4.6.3).
 
 | Elemento (§5.8.6) | Plan |
 |---|---|
-| Compromisos que se aseguran | Los 17 RNF, los criterios de aceptación de los 40 RF, la estrategia de implementación (07d) y los procesos de este PMP |
-| Procedimientos | Revisión de pares de cada *pull request* (VER SG 2); controles automáticos de RNF-13; auditoría de accesibilidad (RNF-06) y pruebas de vulnerabilidad (RNF-10) en cada incremento; revisión del cumplimiento de la Ley 1581 (RNF-11) |
+| Compromisos que se aseguran | Los 17 RNF, los criterios de aceptación de los 40 RF, los umbrales de las 11 medidas de producto y de las 3 de calidad en uso, la estrategia de implementación (07d) y los procesos de este PMP |
+| Procedimientos | Revisión de pares de cada *pull request* (VER SG 2); controles automáticos de RNF-13; auditoría de accesibilidad (RNF-06) y pruebas de vulnerabilidad (RNF-10) en cada incremento; revisión del cumplimiento de la Ley 1581 (RNF-11); medición de las medidas de producto en la verificación de cada incremento (8.9); seguimiento semanal de los 12 KPI (PR-5): cuando uno cruza su umbral de alerta, se analiza su causa con un ciclo PDCA (4.2) |
 | Responsable | Analista de pruebas (6.3.8), con la independencia descrita en 4.6.2 |
 | Relación con otros procesos | El aseguramiento revisa que la verificación y la validación (8.9) se hagan según lo planificado. Usa las líneas base de la configuración (8.4) y reporta las no conformidades al punto de control, donde se analiza su causa raíz (4.2) |
 
