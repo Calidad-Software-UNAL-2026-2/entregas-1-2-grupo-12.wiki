@@ -136,9 +136,11 @@ Los intentos fallidos o abandonados se registrarán por separado; no se consider
 
 **Umbral propuesto por el equipo:** mediana del tiempo de publicación satisfactoria `≤ 6 minutos`.
 
-El valor de seis minutos es un criterio inicial de aceptación que busca que los refugios puedan registrar mascotas sin dedicar un tiempo excesivo al proceso administrativo. Se considera el alcance de la tarea, que incluye campos obligatorios y fotografía, con la información disponible desde el inicio.
+**Justificación desde el dominio.** RF-13 acota el tamaño de la tarea de ESC-03: cinco campos obligatorios (nombre, tipo, sexo, tamaño y edad aproximada), al menos una fotografía (RF-16) y su texto alternativo (RNF-06). El equipo descompuso la tarea en pasos y estima unos 4 minutos para quien la hace por primera vez: cerca de 1,5 minutos para los campos, 1,5 para cargar y ordenar la fotografía, y 1 para el texto alternativo, la revisión y la confirmación. El umbral de 6 minutos deja un margen del 50 % sobre esa estimación, porque los participantes de la prueba usan la plataforma por primera vez.
 
-Este valor **no procede de un RNF ni está fijado por ISO/IEC 25022**. Deberá contrastarse con una prueba piloto de usuarios representativos antes de establecerlo como criterio definitivo del proyecto.
+El tiempo importa en este dominio porque en los refugios publican también los voluntarios (ROL-04, ambigüedad A5), que lo hacen en su tiempo libre y pueden cargar varias mascotas en una misma sesión: a 6 minutos por mascota, publicar 10 toma una hora. Si publicar cuesta más, el catálogo se desactualiza, y eso lo sufren directamente los adoptantes.
+
+Este valor **no procede de un RNF ni está fijado por ISO/IEC 25022**: responde a una necesidad implícita de eficiencia operativa. Se recalibrará con la prueba piloto del incremento 1, en la que también se medirá el tiempo de un integrante del equipo que conozca la tarea, como referencia de usuario experto.
 
 **Características de calidad del producto que influyen**
 
