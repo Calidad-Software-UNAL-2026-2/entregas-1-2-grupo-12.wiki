@@ -12,32 +12,45 @@ Registren aquí el reparto antes de empezar.
 
 | Integrante (usuario de GitHub) | Ejercicio de *tailoring* que lidera |
 |---|---|
-| | Paso 5 — gestión de riesgos |
-| | Paso 6 — estimación, cronograma y presupuesto |
-| | Paso 7 — proceso 1: |
-| | Paso 7 — proceso 2: |
-| Yiduar-DV | Paso 7 — proceso 3: 6.4.3 Definición de requisitos (07e) |
+| jgomezgr | Paso 5 — gestión de riesgos ([[05a-Intro-Gestion-Riesgos]]) |
+| JLopezSep | Paso 6 — estimación, cronograma y presupuesto ([[06a-Intro-Estimacion]], [[06b-Presupuesto-Curva-S]]) |
+| Dagores | Paso 7 — proceso 1: 6.4.4 Definición de la arquitectura ([[07c-Proceso-Definicion-Arquitectura]]) |
+| angomezz | Paso 7 — proceso 2: 6.4.7 Implementación ([[07d-Proceso-Implementacion]]) |
+| Yiduar-DV | Paso 7 — proceso 3: 6.4.3 Definición de requisitos ([[07e-Proceso-Definicion-Requisitos]]) |
+
+## Roles del plan (PMP, §4.6.2)
+
+El [[08a-PMP]] define seis roles para el proyecto. Su asignación a los integrantes del grupo es la siguiente:
+
+| Rol del plan | Integrante (usuario de GitHub) | Responsabilidad principal |
+|---|---|---|
+| Líder del proyecto | Dagores | Planificación, seguimiento y control (procesos 6.3.x); consolida el PMP |
+| Líder técnico | jgomezgr | Arquitectura, configuración y revisión técnica de los *pull requests* |
+| Analista de pruebas | angomezz | Verificación, validación y aseguramiento de la calidad, con revisión independiente |
+| Desarrollador 1 | JLopezSep | Construcción de los módulos asignados en el cronograma |
+| Desarrollador 2 | Yiduar-DV | Construcción de los módulos asignados en el cronograma |
+| Desarrollador 3 | Sin integrante del grupo | En el plan, la consultora es un equipo fijo de seis personas; el grupo académico tiene cinco integrantes, por lo que este rol no tiene un integrante asociado |
 
 ## Estado de la entrega
 
 | Paso | Contenido | Dónde vive | Estado |
 |---|---|---|---|
-| 1 | Extensión del modelo verbal | [[01-Extension-Modelo-Verbal]] | ⬜ |
-| 2 | Actores, necesidades, requisitos de interfaz | [[02b-Actores]], [[02c-Necesidades-Negocio]], [[02d-Necesidades-Interesados]], [[02e-Requisitos-Interfaz]] | ⬜ |
-| 2 | Módulos y requisitos funcionales/no funcionales | Pestaña Issues + vista "Registro de Requisitos" del Project | ⬜ |
-| 3 | Caracterización del mapa de procesos | [[03a-Mapa-Procesos-Caracterizacion]] | ⬜ |
-| 3 | Mapa de procesos (clave) | `docs/mapa-procesos.md` (generado por Actions) | ⬜ |
-| 4 | Declaración de alcance, EDT y entregables | [[04b-Declaracion-Alcance]] | ⬜ |
-| 4 | Modelo de ciclo de vida | [[04c-Modelo-Ciclo-Vida]] | ⬜ |
-| 5 | Introducción y tailoring de gestión de riesgos | [[05a-Intro-Gestion-Riesgos]] | ⬜ |
-| 5 | Registro de riesgos | Pestaña Issues + vista "Registro de Riesgos" del Project | ⬜ |
-| 6 | Introducción, tailoring y estimación (FPA + Planning Poker) | [[06a-Intro-Estimacion]] | ⬜ |
-| 6 | Cronograma (hitos, PERT, ruta crítica) | Milestones + Issues + vista "Roadmap" del Project | ⬜ |
-| 6 | Presupuesto y curva S | [[06b-Presupuesto-Curva-S]] | ⬜ |
-| 7 | Aplicación normativa: selección | [[07a-Aplicacion-Normativa]] | ⬜ |
-| 7 | Caracterización de cada proceso | Páginas `07c-Proceso-<Nombre>`, ... (ver menú lateral) | ⬜ |
-| 8 | PMP | [[08a-PMP]] | ⬜ |
-| 8 | Contrato | [[08b-Contrato]] | ⬜ |
+| 1 | Extensión del modelo verbal | [[01-Extension-Modelo-Verbal]] | ✅ |
+| 2 | Actores, necesidades, requisitos de interfaz | [[02b-Actores]], [[02c-Necesidades-Negocio]], [[02d-Necesidades-Interesados]], [[02e-Requisitos-Interfaz]] | ✅ |
+| 2 | Módulos y requisitos funcionales/no funcionales | Pestaña Issues + vista "Registro de Requisitos" del Project | ✅ |
+| 3 | Caracterización del mapa de procesos | [[03a-Mapa-Procesos-Caracterizacion]] | ✅ |
+| 3 | Mapa de procesos (clave) | `docs/mapa-procesos.md` (generado por Actions) | ✅ |
+| 4 | Declaración de alcance, EDT y entregables | [[04b-Declaracion-Alcance]] | ✅ |
+| 4 | Modelo de ciclo de vida | [[04c-Modelo-Ciclo-Vida]] | ✅ |
+| 5 | Introducción y tailoring de gestión de riesgos | [[05a-Intro-Gestion-Riesgos]] | ✅ |
+| 5 | Registro de riesgos | Pestaña Issues + vista "Registro de Riesgos" del Project | ✅ |
+| 6 | Introducción, tailoring y estimación (FPA + Planning Poker) | [[06a-Intro-Estimacion]] | ✅ |
+| 6 | Cronograma (hitos, PERT, ruta crítica) | Milestones + Issues + vista "Roadmap" del Project | ✅ |
+| 6 | Presupuesto y curva S | [[06b-Presupuesto-Curva-S]] | ✅ |
+| 7 | Aplicación normativa: selección | [[07a-Aplicacion-Normativa]] | ✅ |
+| 7 | Caracterización de cada proceso | Páginas `07c-Proceso-<Nombre>`, ... (ver menú lateral) | ✅ |
+| 8 | PMP | [[08a-PMP]] | ✅ |
+| 8 | Contrato | [[08b-Contrato]] | ✅ |
 
 > Marca ✅ cuando un artefacto esté listo. Recuerden que cualquier
 > integrante debe poder explicar cualquier sección en la sustentación.
@@ -55,13 +68,13 @@ La Entrega 2 se trabaja en este mismo repositorio, en esta wiki y en el mismo Pr
 
 | Paso | Contenido | Dónde vive | Estado |
 |---|---|---|---|
-| 1 | Selección de características de producto | [[E2-01a-Seleccion-Caracteristicas]] | ⬜ |
-| 1 | Características y medidas de producto | Issues `[CAR-XX]` y `[MED-XX]` + vista "Plan de Medición" del Project | ⬜ |
-| 2 | Escenarios, selección de características y medidas de calidad en uso | [[E2-02a-Calidad-En-Uso]] | ⬜ |
-| 3 | KPI de cada proceso crítico | Páginas `E2-03b-KPI-<Proceso>`, ... (molde: [[E2-03a-Molde-KPI-Proceso]]) | ⬜ |
-| 4 | Un ciclo PDCA | [[E2-04a-Ciclo-PDCA]] | ⬜ |
-| 5 | Prácticas de mejora continua | [[E2-05a-Practicas-Mejora-Continua]] | ⬜ |
-| 6 | PMP actualizado con historial de revisiones | [[08a-PMP]] (la misma página de la Entrega 1) | ⬜ |
+| 1 | Selección de características de producto | [[E2-01a-Seleccion-Caracteristicas]] | ✅ |
+| 1 | Características y medidas de producto | Issues `[CAR-XX]` y `[MED-XX]` + vista "Plan de Medición" del Project | ✅ |
+| 2 | Escenarios, selección de características y medidas de calidad en uso | [[E2-02a-Calidad-En-Uso]] | ✅ |
+| 3 | KPI de cada proceso crítico | Páginas `E2-03b-KPI-<Proceso>`, ... (molde: [[E2-03a-Molde-KPI-Proceso]]) | ✅ |
+| 4 | Un ciclo PDCA | [[E2-04a-Ciclo-PDCA]] | ✅ |
+| 5 | Prácticas de mejora continua | [[E2-05a-Practicas-Mejora-Continua]] | ✅ |
+| 6 | PMP actualizado con historial de revisiones | [[08a-PMP]] (la misma página de la Entrega 1) | ✅ |
 
 **Paso 6 — historial de revisiones.** Al inicio de [[08a-PMP]] agreguen una tabla como esta, en lenguaje natural. La versión de la Entrega 1 es la primera:
 
