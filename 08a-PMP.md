@@ -15,6 +15,7 @@
 | 2.4 | 13 de diciembre de 2026 | 5.1.1, 8.7 y Anexo A | Se corrige la comparación del Planning Poker con el cronograma: los 169 puntos cubren solo los incrementos (16,5 semanas), así que se reporta la velocidad que exige el cronograma, unos 20 puntos por sprint, en lugar de una velocidad supuesta. En 8.7 se actualiza el número de medidas de producto a 11: se agrega MED-11 para RNF-01 y se cuentan MED-09 y MED-10, de necesidades implícitas. |
 | 2.5 | 14 de diciembre de 2026 | 4.4 y 8.6 | Se agregan a los métodos la medición de calidad (GQM, ISO/IEC 25022 y 25023, SUS), los KPI de proceso y el ciclo PDCA, y el aseguramiento de la calidad incorpora los umbrales de las medidas y el seguimiento de los KPI, producidos en la Entrega 2. |
 | 2.6 | 14 de diciembre de 2026 | 8.9, Anexo A y sección de revisión cruzada | Se agregan a 8.9 los casos de prueba de los tres escenarios de calidad en uso y de los RNF críticos, sin cambiar umbrales ni cifras. Revisión cruzada de la Entrega 2 por un integrante distinto del redactor: se verificó la coherencia entre los KPI de E2-03b, E2-03c y E2-03d, el ciclo PDCA de ACT-07 (E2-04a) y las prácticas de E2-05a. |
+| 2.7 | 14 de diciembre de 2026 | 5.1.1 y Anexo A | Se registran en la hoja de estimación las cartas de la Ronda 1 del integrante 2 (JLopezSep). El Planning Poker pasa a parcialmente simulado; el consenso de 169 puntos y la velocidad requerida no cambian. |
 
 El contrato ([[08b-Contrato]]) no cambia en la versión 2.0. El detalle de cada cambio, con autor y fecha, está en el historial de la propia wiki (pestaña *History*), que permite comparar esta versión con la de la Entrega 1 (sección 1.2).
 
@@ -400,7 +401,7 @@ R = responsable de ejecutar, A = aprueba, C = consultado, I = informado.
 | Reestimación | En cada punto de control, con las horas reales consumidas (valor ganado) y con el tamaño de los cambios aprobados medido en PF |
 | Ajuste por dificultad técnica (versión 2.0) | El FPA mide el tamaño funcional, no la dificultad técnica. Para las funciones que usan un componente técnico que el equipo no ha usado en el proyecto, la estimación se complementa con una estimación de tres valores hecha después de una prueba técnica de máximo un día. Es el cambio que se estandarizó en el ciclo PDCA ([[E2-04a-Ciclo-PDCA]]) y la práctica PR-1 de [[E2-05a-Practicas-Mejora-Continua]] |
 
-**Brecha parcial (versiones 2.2 y 2.4).** La sesión de Planning Poker se realizó de forma simulada para ilustrar el método. Dio 169 puntos de historia, repartidos entre los incrementos casi igual que los puntos de función. Esos puntos cubren solo el trabajo de los incrementos, que el cronograma programa en 16,5 semanas (ACT-05 a ACT-20); por eso no se usa una velocidad supuesta, sino la que exige el cronograma: unos 20 puntos por sprint de 2 semanas ([[06a-Intro-Estimacion]]). Como las cartas no provienen de una votación real del equipo, la estimación vigente sigue siendo la del FPA; la segunda técnica se aplicará con el equipo, y la velocidad observada en los dos primeros sprints se comparará con la requerida.
+**Brecha parcial (versiones 2.2, 2.4 y 2.7).** La sesión de Planning Poker es parcialmente simulada: la Ronda 1 tiene las cartas reales de dos integrantes (el integrante 1 y JLopezSep), y las de los otros tres, la Ronda 2 y los consensos son simulados para ilustrar el método. Dio 169 puntos de historia, repartidos entre los incrementos casi igual que los puntos de función. Esos puntos cubren solo el trabajo de los incrementos, que el cronograma programa en 16,5 semanas (ACT-05 a ACT-20); por eso no se usa una velocidad supuesta, sino la que exige el cronograma: unos 20 puntos por sprint de 2 semanas ([[06a-Intro-Estimacion]]). Como la sesión no se hizo con todo el equipo, la estimación vigente sigue siendo la del FPA; la sesión se completará con el equipo, y la velocidad observada en los dos primeros sprints se comparará con la requerida.
 
 #### 5.1.2 Plan de personal
 
@@ -815,7 +816,7 @@ Los KPI de proceso se revisan en la reunión semanal (8.1), y las medidas de pro
 | 4.4 Métodos, herramientas y técnicas (§5.4.4) | Cubierta | 06a, 07c, 07d, 07e |
 | 4.5 Aceptación del producto (§5.4.5) | Cubierta | 04c, Issues RNF |
 | 4.6 Organización (§5.4.6) | Parcial: roles propuestos, falta asignarlos a los integrantes | Este documento |
-| 5.1.1 Estimación (§5.5.1.1) | Parcial: Planning Poker simulado (versión 2.2); falta la sesión real del equipo | 06a |
+| 5.1.1 Estimación (§5.5.1.1) | Parcial: Planning Poker parcialmente simulado (versiones 2.2 y 2.7), con la Ronda 1 de dos integrantes; falta la sesión con todo el equipo | 06a |
 | 5.1.2 Personal (§5.5.1.2) | Cubierta | 06a |
 | 5.1.3 Adquisición de recursos (§5.5.1.3) | Cubierta | 06b |
 | 5.1.4 Capacitación (§5.5.1.4) | Brecha parcial | 05a, 07c, 07d (GP 2.5) |
@@ -844,7 +845,7 @@ Los KPI de proceso se revisan en la reunión semanal (8.1), y las medidas de pro
 
 **Brechas que el equipo debe cerrar antes de la sustentación:**
 
-1. Realizar la sesión real de Planning Poker con el equipo (la registrada en 06a es simulada) y comparar la velocidad de los dos primeros sprints con los 20 puntos por sprint que exige el cronograma.
+1. Completar la sesión de Planning Poker con todo el equipo (la registrada en 06a tiene la Ronda 1 de dos integrantes y el resto simulado) y comparar la velocidad de los dos primeros sprints con los 20 puntos por sprint que exige el cronograma.
 2. Asignar los roles de 4.6.2 a los integrantes del grupo en [[Home]].
 
 Las demás brechas (capacitación formal, plan de comunicaciones completo, SQAP y plan de pruebas detallado) son propias de un proyecto académico en fase de propuesta. El plan las reconoce y define cuándo se cierran.
