@@ -761,7 +761,22 @@ Los KPI de proceso se revisan en la reunión semanal (8.1), y las medidas de pro
 | Responsables e independencia | El analista de pruebas planifica y ejecuta la verificación y la validación, separado de quienes desarrollan (4.6.2). Los desarrolladores solo escriben las pruebas unitarias |
 | Entornos | Entorno de pruebas para la verificación (sin datos personales reales) y producción para la validación, que necesita la versión desplegada ([[04c-Modelo-Ciclo-Vida]]) |
 
-**Brecha parcial.** Falta el plan de pruebas detallado, con casos de prueba por requisito y datos de prueba. Se elabora en cada incremento, dentro de 6.4.9.
+**Casos de prueba.** Los casos concretan la verificación y la validación de esta sección sin añadir umbrales nuevos: cada caso toma su criterio de éxito de una medida ya definida en [[E2-01a-Seleccion-Caracteristicas]] o en [[E2-02a-Calidad-En-Uso]]. Los ejecuta el analista de pruebas en la verificación de cada incremento (ACT-09, ACT-15 y ACT-19) y en su validación (ACT-10, ACT-16 y ACT-20), en el entorno de pruebas y con datos de prueba, sin datos personales reales.
+ 
+| Caso | Qué se prueba | Requisito y medida | Datos de prueba | Criterio de éxito (ya definido en el plan) | Momento |
+|---|---|---|---|---|---|
+| CP-01 | Buscar con dos filtros en teléfono móvil, sin ayuda | ESC-01; RF-18 #29, RF-19 #30; RNF-08 #60; Ef-1-G | Catálogo de prueba con mascotas de refugios verificados; adoptante nuevo sin capacitación previa | Al menos 90 % de las tareas completadas sin ayuda | Validación de cada incremento |
+| CP-02 | Enviar una consulta desde la ficha de una mascota | ESC-02; RF-17, RF-25 #36; RNF-08 #60; Ef-1-G | Cuenta de prueba con sesión iniciada; ficha de una mascota disponible | Al menos 90 % de las tareas completadas sin ayuda, con la consulta enviada a la mascota y refugio correctos y confirmación del sistema | Validación |
+| CP-03 | Publicar una mascota con fotografía y texto alternativo | ESC-03; RF-13, RF-16; RNF-06 #58; Ey-1-G | Cuenta de refugio ya verificada; datos obligatorios de una mascota y una fotografía de prueba | Ficha publicada en estado «disponible» y mediana del tiempo de la tarea ≤ 6 min | Validación |
+| CP-04 | Satisfacción con la plataforma | RNF-07; SUs-1-G | Los participantes de CP-01 a CP-03 (8 personas o más) | SUS ≥ 80 | Validación |
+| CP-05 | Tiempo de respuesta de la búsqueda | RNF-02 #54; MED-01 #113 | Catálogo de prueba y carga de usuarios simulados con la herramienta de carga | Cumple el umbral de MED-01 | Verificación |
+| CP-06 | Carga de páginas con red lenta | RNF-01 #53; MED-11 #123 | Páginas con fotografías de prueba y una red de velocidad limitada | Cumple el umbral de MED-11 (p95) | Verificación |
+| CP-07 | Capacidad de usuarios simultáneos | RNF-03 #55; MED-02 #114 | Usuarios simulados en el entorno de pruebas | Cumple el umbral de MED-02 | Verificación |
+| CP-08 | Accesibilidad de las pantallas | RNF-06 #58; MED-04 #116 | Pantallas de los tres escenarios; analizador automático y revisión manual | Cumple el umbral de MED-04 | Verificación |
+| CP-09 | Acceso por rol y registro de decisiones | RNF-12 #64, RNF-16 #45; MED-07 #119 y MED-09 #121 | Cuentas de prueba de adoptante, refugio y administrador; una solicitud de adopción y una verificación de refugio | Cumple los umbrales de MED-07 y MED-09 | Verificación |
+| CP-10 | Cifrado y autorización del tratamiento de datos | RNF-09 #61, RNF-11 #63; MED-08 #120; KPI-4 de [[E2-03c-KPI-Implementacion]] | Registro de una cuenta de prueba | Cumple el umbral de MED-08 y sin defectos de seguridad y privacidad escapados (KPI-4: meta 0) | Verificación |
+ 
+**Trazabilidad y orden.** Cada caso se ejecuta primero en la verificación del incremento que construye el requisito y se repite como regresión en los siguientes. Los defectos se registran con el label `defecto` y el proceso de origen, que alimentan los KPI-4 de [[E2-03b-KPI-Definicion-Arquitectura]] y [[E2-03c-KPI-Implementacion]]. Los casos de los demás RF y RNF se elaboran de la misma forma al inicio de cada incremento.
 
 ---
 
