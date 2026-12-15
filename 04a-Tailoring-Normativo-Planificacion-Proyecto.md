@@ -114,13 +114,3 @@ Antes de dar por cerrado el paso, Nova aplicó **GP 2.10 Revisar el estado con l
 ### 3.9 Resultado
 
 Al terminar, Nova había ejecutado íntegramente las cinco tareas de la actividad a) (procesos declarados, objetivos y restricciones, alcance, EDT y modelo de ciclo de vida), dejando explícitamente pospuestas la actividad b) al Paso 6 y la actividad c) fuera del alcance de la entrega. Los tres artefactos centrales quedaron revisados con el docente/monitor y consolidados como línea base. El marco preliminar de cronograma, recursos y costo dejó además el terreno preparado para que el Paso 6 desarrolle en detalle la estimación, el cronograma y el presupuesto, y para que el Paso 8 consolide, ya sin necesidad de reescribirlos, estos mismos artefactos dentro del PMP (**CMMI SP 2.7**, aplicado en ese paso posterior).
-
----
-
-## 4. Del ejemplo a su propio trabajo
-
-Para sus ejercicios de *tailoring* (Pasos 5, 6 y 7), repitan esta estructura:
-
-1. **Introduzcan** el proceso y sus documentos complementarios.
-2. **Adapten** cada norma con una tabla de decisiones (se aplica / parcial / no se aplica) y **justifiquen** cada decisión.
-3. **Narren** cómo se ejecutaría el proceso en un caso concreto, citando cada cláusula seleccionada.
