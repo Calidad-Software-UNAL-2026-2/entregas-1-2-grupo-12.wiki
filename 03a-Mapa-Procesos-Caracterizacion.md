@@ -64,7 +64,7 @@ El proyecto sigue un **modelo de ciclo de vida incremental** (se justifica en [[
 | 6.4.13 Mantenimiento | El mantenimiento posterior a la entrega queda fuera del alcance. Durante el proyecto, los defectos de incrementos ya entregados se corrigen dentro de 6.4.7 y 6.4.9 del incremento siguiente. |
 | 6.4.14 Disposición | No se retira ningún sistema existente y el retiro de PetAdopt no forma parte del proyecto. |
 
-## 3. Molde de caracterización (copiar y pegar por cada proceso)
+## 3. Molde de caracterización 
 
 Use este bloque una vez por cada proceso seleccionado, sin importar su tipo:
 
