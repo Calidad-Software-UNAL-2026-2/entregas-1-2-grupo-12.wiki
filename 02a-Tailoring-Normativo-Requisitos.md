@@ -106,12 +106,3 @@ Como no había interesados reales con quienes negociar, la actividad de análisi
 
 Al terminar, Nova contaba con actores identificados, necesidades de negocio e interesados documentadas, requisitos funcionales y no funcionales registrados y agrupados por módulo, interacciones externas identificadas y una línea base aprobada por los cinco integrantes. Además, el proceso quedó documentado, con responsables y recursos, de modo que otra persona del equipo podría repetirlo: esa es precisamente la diferencia entre "hacer requisitos" y tener un proceso de requisitos administrado (**GG 2**). Esta línea base es el insumo directo para el alcance, la estimación y el cronograma de los pasos siguientes.
 
----
-
-## 4. Del ejemplo a su propio trabajo
-
-Para sus ejercicios de *tailoring* (Pasos 5, 6 y 7), repitan esta estructura:
-
-1. **Introduzcan** el proceso y sus documentos complementarios.
-2. **Adapten** cada norma con una tabla de decisiones (se aplica / parcial / no se aplica) y **justifiquen** cada decisión.
-3. **Narren** cómo se ejecutaría el proceso en un caso concreto, citando cada cláusula seleccionada.
